@@ -8,4 +8,6 @@ Formularz powinien zawierać następujące pola:
 * Przycisk logowania
 
 Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie.
+
 Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu.
+
