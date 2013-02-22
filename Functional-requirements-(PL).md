@@ -4,5 +4,8 @@ Formularz powinien zawierać następujące pola:
 
 * Adres e-mail użytkownika
 * Hasło
+* Zapamiętaj mnie
+* Przycisk logowania
 
-Po zalogowaniu użytkownik widzi stronę główną serwisu.
+Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie.
+Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu.
