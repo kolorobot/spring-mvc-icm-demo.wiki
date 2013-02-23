@@ -22,13 +22,15 @@ Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główn
 
 ### Formularz dodania nowego zgłoszenia awarii
 
+Role: Admin, Pracownik, Użytkownik
+
 Formularz powinien zawierać następujące pola:
 
-* Typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
-* Opis incydentu - pole tekstowe, obowiązkowe
-* Ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Kod, Miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Przycisk "Utwórz"
+* typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
+* opis incydentu - pole tekstowe, obowiązkowe
+* ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* przycisk "Utwórz"
 
 Pola obowiązkowe oznaczone czerwonym znakiem asterisk, z komentarzem "* pole obowiązkowe" pod formularzem.
 
