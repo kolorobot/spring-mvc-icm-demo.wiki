@@ -3,26 +3,13 @@
 ### Role użytkowników
 
 * Użytkownik
-
-@TODO
-
 * Administrator
-
-@TODO
-
 * Pracownik
-
-@TODO
 
 ### Interfejs użytkownika
 
 * Formularze
-
-@TODO
-
 * Wyświetlanie błędów
-
-@TODO
 
 ## Wymagania funkcjonalne
 
@@ -31,15 +18,14 @@
 Formularz powinien zawierać następujące pola:
 
 * Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Adres e-mail użytkownika - pole tekstowe, obowiązkowe. **Pole musi być unikalne w bazie danych**
+* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków. **Pole musi być unikalne w bazie danych**. Pole musi mieć prawidłowy format e-mail.
 * Telefon - pole tekstowe, nieobowiązkowe
-* Hasło 
-* Powtórz hasło (takie samo jak hasło)
-* Rola - jest to pole pomocnicze, które ma ułatwić testowanie. W realnym projekcie taka opcja jest zwykle niedostępna.
+* Hasło - pole obowiązkowe, ograniczenie 50 znaków
+* Powtórz hasło - pole obowiązkowe, ograniczenie 50 znaków
+* Rola - pole pomocnicze, które ma ułatwić testowanie. W realnym projekcie taka opcja jest zwykle niedostępna.
 
-Podczas zakładania konta, wykonywane są następujące walidacje:
+Podczas zakładania konta, wykonywane są następujące dodatkowe walidacje:
 
-* Wymagane pola muszą zostać ustawione
 * Konto użytkownika musi być unikalne w systemie. W przypadku, gdy tak nie jest, komunikat o błędzie powinien zostać wyświetlony
 * Hasło musi zostać wpisane dwukrotnie. Jeżeli hasła nie są takie same, komunikat o błedzie powinien zostać wyświetlony
 
@@ -47,9 +33,9 @@ Podczas zakładania konta, wykonywane są następujące walidacje:
 
 Formularz powinien zawierać następujące pola:
 
-* Adres e-mail użytkownika
-* Hasło
-* Zapamiętaj mnie
+* Adres e-mail użytkownika - pole wymagane
+* Hasło - pole wymagane
+* Zapamiętaj mnie - zaznaczenie opcji spowoduje, że użytkownik zostanie zapamiętany na pewien czas na danym komputerze. Po ponownym uruchomieniu przeglądarki (i podaniu kodu operatora), formularz logowania nie pojawi się
 * Przycisk logowania
 
 Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie.
