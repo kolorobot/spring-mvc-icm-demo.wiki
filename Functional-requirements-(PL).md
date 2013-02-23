@@ -63,9 +63,33 @@ Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 
 ** Niepotwierdzony (kod: 2)
 ** Rozwiązany (kod: 3)
 ** Zamknięty (kod: 4)
-* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji.
+* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji. W zależności od roli, inne akcje są dostępne:
+** Użytkownik - szczególy incydentu.
+** Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
 
+### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
+* Administrator - może zobaczyć szczegóły wszystkich incydentów, zgłoszonych przez wszystkich pozostałych użytkowników systemu.
+* Pracownik - może zobaczyć szczegóły tych incydentów, które sam utworzył, lub do których jest przypisany.
+* Użytkownik - może zobaczyć szczegóły tych incydentów, które sam utworzył.
+
+Strona status incydentu zawiera informacje o zgłoszeniu pobrane z tabel `incident' dla id równego identyfikatorowi incydentu, oraz tabel powiązanych: `audit`, `account`, `address`.
+
+Następujące informacje dostępne są dla wszystkich użytkowników (jeżeli nie ma informacji wyświetlony zostanie znak "-"):
+
+* ID - tabela `incident` pole `id`
+* Utworzony - tabela `incident` pole `created`
+* Typ incydentu - tabela `incident` pole `type`
+* Opis incydentu - tabela `incident` pole `description`
+* Adres incydentu - tabela `address` pola: `address_line`, `city_line`
+* Status - tabela `incident` pole `status`
+* Zgłaszający - tabela `account` pola: `email`, `phone`, `name`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
+* Przypisany - tabela `account` pola: `email`, `phone`, `name`
+* Lista audytów - tabela `audit`. Najnowsze audytu powinny znajdować się na początku listy
+** ID - pole `id`
+** Utworzony - pole `created`
+** Opis - pole `description`
+** Status - pola: `previous_status` i `status`, oddzielone "=>" (mówiącym o zmianie statusu)
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
@@ -79,11 +103,9 @@ Formularz powinien zawierać następujące pola:
 * kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
 * przycisk "Utwórz"
 
-Pola obowiązkowe oznaczone czerwonym znakiem asterisk, z komentarzem "* pole obowiązkowe" pod formularzem.
-
 Przesłanie formularza dodania nowego zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
 
-Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
+1. Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 
 * id
 * created - data wprowadzenia zgłoszenia
@@ -95,7 +117,7 @@ Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 * assignee_id - NULL
 * creator_id - identyfikator aktualnie zalogowanego użytkownika
 
-Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
+2. Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
 
 * id
 * address_line - ulica, nr domu
@@ -144,25 +166,3 @@ Formularz wprowadzania numeru zgłoszenia powinien zawierać następujące pole:
 
 - Numer zgłoszenia: pole tekstowe, obowiązkowe
 - Przycisk "Wyszukaj zgłoszenie"
-
-### Sprawdzenie statusu zgłoszenia
-
-Strona status zgłoszenia zawiera informacje o zgłoszeniu pobrane z tabel zgloszenia_awarii dla id równego identyfikatorowi zgłoszenia oraz opisy_prac dla id_zgloszenia równego identyfikatorowi zgłoszenia:
-
-- Imię zgłaszającego (zgloszenia_awarii.imie_zglaszajacego)
-- Nazwisko zgłaszającego (zgloszenia_awarii.nazwisko_zglaszajacego)
-- Numer telefonu zgłaszającego (zgloszenia_awarii.nr_telefonu_zglaszajacego)
-- Adres e-mail zgłaszającego (zgloszenia_awarii.adres_email_zglaszajacego)
-- Rodzaj awarii (dekodowane zgloszenia_awarii.rodzaj_awarii, "elektryczna" dla 1, "gazowa" dla 2, "hydrauliczna" dla 3, "kominiarska" dla 4)
-- Adres wystąpienia awarii (ulica, budynek, lokal)  (zgloszenia_awarii.ulica_awarii, zgloszenia_awarii.budynek_awarii, zgloszenia_awarii.lokal_awarii)
-- Opis awarii (zgloszenia_awarii.opis_awarii)
-- Data i czas zgłoszenia awarii (zgloszenia_awarii.data_zgloszenia_awarii)
-- Status awarii (dekodowane zgloszenia_awarii.status_awarii, "nowe" dla 1, "potwierdzone" dla 2, "niepotwierdzone" dla 3, "w trakcie naprawy" dla 4, "naprawione" dla 5)
-- Data i czas aktualizacji zgłoszenia (zgloszenia_awarii.data_aktualizacji_zgloszenia)
-- Imię odpowiedzialnego pracownika (zgloszenia_awarii.imie_pracownika)
-- Nazwisko odpowiedzialnego pracownika (zgloszenia_awarii.nazwisko_pracownika)
-- Numer telefonu odpowiedzialnego pracownika (zgloszenia_awarii.nr_telefonu_pracownika)
-- Opisy prac przypisane do zgłoszenia w odwrotnej kolejności chronologicznej (od najnowszych do najstarszych):
-- Status awarii po wykonaniu prac (opisy_prac.status_awarii)
-- Opis prac (opisy_prac.opis_prac)
-- Data i czas aktualizacji (opisy_prac.data_aktualizacji)
