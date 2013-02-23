@@ -97,32 +97,32 @@ Role: Administrator, Pracownik, Użytkownik
 
 Formularz powinien zawierać następujące pola:
 
-* typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
-* opis incydentu - pole tekstowe, obowiązkowe
-* ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* przycisk "Utwórz"
+* Typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Opis incydentu - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
+* Ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Przycisk "Utwórz"
 
 Przesłanie formularza dodania nowego zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
 
-1. Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
+Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 
-* id
-* created - data wprowadzenia zgłoszenia
-* description - opis incydentu
-* incident_type - typ incydentu
-* operator_id - identyfikator operatora
-* status - status = 0 (`NEW`)
-* address_id - identyfikator adresu z tabeli `address`
-* assignee_id - NULL
-* creator_id - identyfikator aktualnie zalogowanego użytkownika
+* `id`
+* `created` - data wprowadzenia zgłoszenia
+* `description` - opis incydentu
+* `incident_type` - typ incydentu
+* `operator_id` - identyfikator operatora
+* `status` - status = 0 (`NEW`)
+* `address_id` - identyfikator adresu z tabeli `address`
+* `assignee_id` - NULL
+* `creator_id` - identyfikator aktualnie zalogowanego użytkownika
 
-2. Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
+Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
 
-* id
-* address_line - ulica, nr domu
-* city_line - kod, miasto
-* operator_id - identyfikator operatora
+* `id`
+* `address_line` - ulica, nr domu
+* `city_line` - kod, miasto
+* `operator_id` - identyfikator operatora
 
 W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent został pomyślnie utworzony!" wraz z podaniem jego identyfikatora. 
 
