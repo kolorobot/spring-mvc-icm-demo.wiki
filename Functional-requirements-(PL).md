@@ -69,7 +69,9 @@ Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 
 
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
-Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Aby wyświetlić incydent, należy wprowadzić jego identyfikator i wcisnąć `<ENTER>`.
+Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole akceptować powinno jedynie wartości liczbowe. 
+
+Aby wyświetlić incydent, należy wprowadzić jego identyfikator i wcisnąć `<ENTER>`.
 
 W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu - stosowny komunikat zostanie wyświetlony.
 
