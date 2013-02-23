@@ -58,14 +58,14 @@ Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 
 * Utworzony - data utworzenia
 * Typ incydentu - typ incydentu
 * Status - incydent może posiadać następujące statusy:
-** Zgłoszony (kod: 0)
-** Potwierdzony (kod: 1)
-** Niepotwierdzony (kod: 2)
-** Rozwiązany (kod: 3)
-** Zamknięty (kod: 4)
+    * Zgłoszony (kod: 0)
+    * Potwierdzony (kod: 1)
+    * Niepotwierdzony (kod: 2)
+    * Rozwiązany (kod: 3)
+    * Zamknięty (kod: 4)
 * Akcja - rozwijane menu zawierające odnośniki do możliwych akcji. W zależności od roli, inne akcje są dostępne:
-** Użytkownik - szczególy incydentu.
-** Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
+    * Użytkownik - szczególy incydentu.
+    * Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
@@ -86,10 +86,10 @@ Następujące informacje dostępne są dla wszystkich użytkowników (jeżeli ni
 * Zgłaszający - tabela `account` pola: `email`, `phone`, `name`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
 * Przypisany - tabela `account` pola: `email`, `phone`, `name`
 * Lista audytów - tabela `audit`. Najnowsze audytu powinny znajdować się na początku listy
-** ID - pole `id`
-** Utworzony - pole `created`
-** Opis - pole `description`
-** Status - pola: `previous_status` i `status`, oddzielone "=>" (mówiącym o zmianie statusu)
+    * ID - pole `id`
+    * Utworzony - pole `created`
+    * Opis - pole `description`
+    * Status - pola: `previous_status` i `status`, oddzielone "=>" (mówiącym o zmianie statusu)
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
