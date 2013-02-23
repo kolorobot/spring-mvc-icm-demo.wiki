@@ -1,5 +1,11 @@
 ## Założenia ogólne
 
+### Ogólny opis systemu
+
+Incydent, Audyt, Ogólnie: Flow.
+
+### Identyfikator operatora
+
 ### Role użytkowników
 
 * Użytkownik
@@ -38,13 +44,32 @@ Formularz powinien zawierać następujące pola:
 * Zapamiętaj mnie - zaznaczenie opcji spowoduje, że użytkownik zostanie zapamiętany na pewien czas na danym komputerze. Po ponownym uruchomieniu przeglądarki (i podaniu kodu operatora), formularz logowania nie pojawi się
 * Przycisk logowania
 
-Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie.
+Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie: "Błąd podczas logowania. Spróbuj ponownie."
 
-Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu.
+Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu - listę incydentów.
+
+### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
+
+Role: Administrator, Pracownik, Użytkownik
+
+Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 4) i dacie wprowadzenia. W razie braku rekordów, wyświetlona powinna zostać odpowiednia informacja. Lista incydentów wyświetlona jest w postaci tabeli i zawiera następujące kolumny:
+
+* ID - unikalny identyfikator incydentu, nadawany podczas tworzenia nowego incydentu
+* Utworzony - data utworzenia
+* Typ incydentu - typ incydentu
+* Status - incydent może posiadać następujące statusy:
+** Zgłoszony (kod: 0)
+** Potwierdzony (kod: 1)
+** Niepotwierdzony (kod: 2)
+** Rozwiązany (kod: 3)
+** Zamknięty (kod: 4)
+* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji.
+
+
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
-Role: Admin, Pracownik, Użytkownik
+Role: Administrator, Pracownik, Użytkownik
 
 Formularz powinien zawierać następujące pola:
 
@@ -112,24 +137,6 @@ data_aktualizacji - odpowiednio sformatowana data i czas current_date
 - W przypadku poprawnej aktualizacji i utworzenia wpisu wyświetlenie komunikatu "Zgłoszenie zostało zaktualizowane" wraz z podaniem jego identyfikatora. W przypadku błędu SQL wyświetlenie komunikatu "Wystąpił błąd, zgłoszenie nie zostało zaktualizowane".
 
 Uwaga! Operacje 1 i 2 powinny zostać wykonane w jednej transakcji.
-
-### Strona główna serwisu
-
-Dla użytkownika bez uprawnień administracyjnych zawiera dwa linki:
-
-- Nowe zgłoszenie awarii
-- Sprawdź status zgłoszenia
-
-Dla użytkownika z uprawnieniami administracyjnymi zawiera dwa linki:
-
-- Aktualizuj zgłoszenie awarii
-- Sprawdź status zgłoszenia
-
-Strona "Nowe zgłoszenie awarii" zawiera formularz dodania nowego zgłoszenia.
-
-Strona "Aktualizuj zgłoszenie awarii" zawiera formularz obsługi zgłoszenia.
-
-Strona "Sprawdź status zgłoszenia" zawiera formularz wprowadzenia numeru zgłoszenia.
 
 ### Wyszukanie zgłoszenia
 
