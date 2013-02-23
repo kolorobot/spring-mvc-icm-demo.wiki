@@ -136,34 +136,25 @@ W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent o id {id} z
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
-### Formularz obsługi zgłoszenia awarii
+### Formularz obsługi zgłoszenia awarii (audyty) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
-Nad formularzem powinien znajdować się opis awarii obejmujący wszystkie dane wprowadzone w zgłoszeniu (imię, nazwisko, numer telefonu, adres e-mail zgłaszającego, rodzaj, adres i opis awarii) oraz opis podjętych dotychczas działań.
-
-Formularz powinien zawierać następujące pola:
-
-- Imię odpowiedzialnego pracownika - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
-- Nazwisko odpowiedzialnego pracownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-- Numer telefonu odpowiedzialnego pracownika - pole tekstowe, obowiązkowe, ograniczenie 20 znaków, walidacja poprawności (nie zawiera innych znaków niż cyfry, spacje, myślniki i znak plus na początku)
-- Status zgłoszenia awarii - lista rozwijana, pole obowiązkowe, lista zawierająca pozycje: "nowe", "potwierdzone", "niepotwierdzone", "w trakcie naprawy", "naprawione"
-- Opis wykonanych prac - pole textarea, nieobowiązkowe, o wysokości 5 linii
-- Przycisk "Aktualizuj zgłoszenie"
-
-Pola obowiązkowe oznaczone czerwonym znakiem asterisk, z komentarzem "* pole obowiązkowe" pod formularzem.
-
-Przesłanie formularza obsługi zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
-
-- Aktualizację wpisu w tabeli zgloszenia_awarii o id obsługiwanego zgłoszenia w zakresie następujących pól:
-imie_pracownika - zawartość pola formularza "Imię odpowiedzialnego pracownika"
-nazwisko_pracownika - zawartość pola formularza "Nazwisko odpowiedzialnego pracownika"
-nr_telefonu_pracownika - zawartość pola formularza "Numer telefonu odpowiedzialnego pracownika"
-status_awarii - w zależności od zawartości pola formularza "Status zgłoszenia awarii": 1 gdy "nowe", 2 gdy "potwierdzone", 3 gdy "niepotwierdzone", 4 gdy "w trakcie naprawy", 5 gdy "naprawione"
-- Utworzenie nowego wpisu w tabeli opisy_prac o następującym wypełnieniu pól:
-id - nadany automatycznie identyfikator opisu
-id_zgloszenia - id obsługiwanego zgłoszenia
-status_awarii - w zależności od zawartości pola formularza "Status zgłoszenia awarii": 1 gdy "nowe", 2 gdy "potwierdzone", 3 gdy "niepotwierdzone", 4 gdy "w trakcie naprawy", 5 gdy "naprawione"
-opis_prac - zawartość pola formularza "Opis wykonanych prac"
-data_aktualizacji - odpowiednio sformatowana data i czas current_date
-- W przypadku poprawnej aktualizacji i utworzenia wpisu wyświetlenie komunikatu "Zgłoszenie zostało zaktualizowane" wraz z podaniem jego identyfikatora. W przypadku błędu SQL wyświetlenie komunikatu "Wystąpił błąd, zgłoszenie nie zostało zaktualizowane".
-
-Uwaga! Operacje 1 i 2 powinny zostać wykonane w jednej transakcji.
+* Użytkownik - nie ma dostępu do tej funkcjonalności (nie może wyświetlić formularza i dodać nowego audytu)
+* Pracownik
+    * Może zmieniać status incydentów do niego przypisanych
+    * Może dodać opis oraz zmienić status
+    * Następujące zmiany statusów są możliwe:
+          * Zgłoszony: zmiana na Potwierdzony, Niepotwierdzony, Rozwiązany
+          * Potwierdzony: zmiana na Zgłoszony, Niepotwierdzony, Rozwiązany
+          * Niepotwierdzony: zmiana na Zgłoszony, Potwierdzony, Rozwiązany
+          * Rozwiązany: zmiana na Zgłoszony, Potwierdzony, Niepotwierdzony
+* Administrator
+    * Może zmieniać status wszystkich incydentów
+    * Może przypisać pracownika następujących przypadkach:
+          * Incydent Zgłoszony
+          * Incydent Niepotwierdzony
+          * Incydent Rozwiązany
+    * Następujące zmiany statusów są możliwe:
+          * Niepotwierdzony: zmiana na Zgłoszony lub Zamknięty
+          * Rozwiązany: zmiana na Zgłoszony lub Zamknięty
+          * Niepotwierdzony: zmiana na Zgłoszony, Potwierdzony, Rozwiązany
+          * Rozwiązany: zmiana na Zgłoszony, Potwierdzony, Niepotwierdzony
