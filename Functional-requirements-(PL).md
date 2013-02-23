@@ -109,8 +109,8 @@ Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 
 * `id`
 * `created` - data wprowadzenia zgłoszenia
-* `description` - opis incydentu
-* `incident_type` - typ incydentu
+* `description` - opis incydentu, dopuszczalny rozmiar 255
+* `incident_type` - typ incydentu, dopuszczalny rozmiar 50
 * `operator_id` - identyfikator operatora
 * `status` - status = 0 (`NEW`)
 * `address_id` - identyfikator adresu z tabeli `address`
@@ -124,9 +124,9 @@ Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
 * `city_line` - kod, miasto
 * `operator_id` - identyfikator operatora
 
-W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent został pomyślnie utworzony!" wraz z podaniem jego identyfikatora. 
+W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent o id {id} został pomyślnie utworzony!".
 
-W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu". Dodatkowo, błedne pole powinny zostać wskazane.
+W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
 ### Formularz obsługi zgłoszenia awarii
 
