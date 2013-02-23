@@ -1,11 +1,12 @@
-### Zakladanie konta uzytkownika
+### Zakladanie konta uzytkownika (US: Użytkownik może założyć konto)
 
 Formularz powinien zawierać następujące pola:
 
-- Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-- Adres e-mail użytkownika - pole tekstowe, obowiązkowe, 
-- Hasło 
-- Powtórz hasło (takie samo jak hasło)
+* Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, 
+* Telefon - pole tekstowe, nieobowiązkowe
+* Hasło 
+* Powtórz hasło (takie samo jak hasło)
 
 ### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
 
@@ -20,7 +21,7 @@ Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie.
 
 Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu.
 
-### Formularz dodania nowego zgłoszenia awarii
+### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
 Role: Admin, Pracownik, Użytkownik
 
