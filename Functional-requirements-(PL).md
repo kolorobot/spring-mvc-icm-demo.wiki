@@ -67,6 +67,12 @@ Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 
     * Użytkownik - szczególy incydentu.
     * Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
 
+### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
+
+Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Aby wyświetlić incydent, należy wprowadzić jego identyfikator i wcisnąć `<ENTER>`.
+
+W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu - stosowny komunikat zostanie wyświetlony.
+
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
 * Administrator - może zobaczyć szczegóły wszystkich incydentów, zgłoszonych przez wszystkich pozostałych użytkowników systemu.
@@ -159,10 +165,3 @@ data_aktualizacji - odpowiednio sformatowana data i czas current_date
 - W przypadku poprawnej aktualizacji i utworzenia wpisu wyświetlenie komunikatu "Zgłoszenie zostało zaktualizowane" wraz z podaniem jego identyfikatora. W przypadku błędu SQL wyświetlenie komunikatu "Wystąpił błąd, zgłoszenie nie zostało zaktualizowane".
 
 Uwaga! Operacje 1 i 2 powinny zostać wykonane w jednej transakcji.
-
-### Wyszukanie zgłoszenia
-
-Formularz wprowadzania numeru zgłoszenia powinien zawierać następujące pole:
-
-- Numer zgłoszenia: pole tekstowe, obowiązkowe
-- Przycisk "Wyszukaj zgłoszenie"
