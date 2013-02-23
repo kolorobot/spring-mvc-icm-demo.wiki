@@ -24,38 +24,38 @@ Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główn
 
 Formularz powinien zawierać następujące pola:
 
-* Imię zgłaszającego - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
-* Nazwisko zgłaszającego - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Numer telefonu zgłaszającego - pole tekstowe, obowiązkowe, ograniczenie 20 znaków, walidacja poprawności (nie zawiera innych znaków niż cyfry, spacje, myślniki i znak plus na początku)
-* Adres e-mail zgłaszającego - pole tekstowe, nieobowiązkowe, ograniczenie 40 znaków, walidacja poprawności (zgodność z RFC)
-* Rodzaj awarii - lista rozwijalna, pole obowiązkowe, lista zawierająca pozycje: "-- brak --" (domyślna), "elektryczna", "gazowa", "hydrauliczna", "kominiarska"
-* Adres wystąpienia awarii - sekcja składająca się z trzech pól tekstowych: ulica - pole obowiązkowe, ograniczenie 30 znaków, numer budynku - pole nieobowiązkowe, ograniczenie 5 znaków, numer lokalu - pole nieobowiązkowe, ograniczenie 5 znaków [awaria może wystąpić na ulicy, bez związku z konkretnym budynkiem, np. wyciek z instalacji wodociągowej]
-* Opis awarii - pole textarea, obowiązkowe, o wysokości 5 linii
-* Przycisk "Prześlij zgłoszenie"
+* Typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 30 znaków
+* Opis incydentu - pole tekstowe, obowiązkowe
+* Ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Kod, Miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Przycisk "Utwórz"
 
 Pola obowiązkowe oznaczone czerwonym znakiem asterisk, z komentarzem "* pole obowiązkowe" pod formularzem.
 
 Przesłanie formularza dodania nowego zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
 
-Utworzenie nowego wpisu w tabeli zgloszenia_awarii o następującym wypełnieniu pól:
-* id - nadany automatycznie identyfikator zgłoszenia
-* imie_zglaszajacego - zawartość pola formularza "Imię zgłaszającego"
-* nazwisko_zglaszajacego - zawartość pola formularza "Nazwisko zgłaszającego"
-* nr_telefonu_zglaszajacego - zawartość pola formularza "Numer telefonu zgłaszającego"
-* adres_email_zglaszajacego - zawartość pola formularza "Adres e-mail zgłaszającego" lub NULL gdy pole zawiera pusty ciąg znaków
-* rodzaj_awarii - w zależności od zawartości pola formularza "Rodzaj awarii": 1 gdy "elektryczna", 2 gdy "gazowa", 3 gdy "hydrauliczna", 4 gdy "kominiarska"
-* ulica_awarii - zawartość pola formularza "Ulica" w sekcji "Adres awarii"
-* budynek_awarii - zawartość pola formularza "Numer budynku" w sekcji "Adres awarii" lub NULL gdy pole zawiera pusty ciąg znaków
-* lokal_awarii - zawartość pola formularza "Numer lokalu" w sekcji Adres awarii" lub NULL gdy pole zawiera pusty ciąg znaków
-* opis_awarii - zawartość pola formularza "Opis awarii"
-* imie_pracownika - NULL
-* nazwisko_pracownika - NULL
-* nr_telefonu_pracownika - NULL
-* status_awarii - 1
-* data_zgloszenia_awarii - odpowiednio sformatowana data i czas current_date
-* data_aktualizacji_zgloszenia - NULL
+Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 
-W przypadku utworzenia wpisu wyświetlenie komunikatu "Zgłoszenie zostało dodane" wraz z podaniem jego identyfikatora. W przypadku błędu SQL wyświetlenie komunikatu "Wystąpił błąd, zgłoszenie nie zostało dodane".
+* id
+* created - data wprowadzenia zgłoszenia
+* description - opis incydentu
+* incident_type - typ incydentu
+* operator_id - identyfikator operatora
+* status - status = 0 (`NEW`)
+* address_id - identyfikator adresu z tabeli `address`
+* assignee_id - NULL
+* creator_id - identyfikator aktualnie zalogowanego użytkownika
+
+Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
+
+* id
+* address_line - ulica, nr domu
+* city_line - kod, miasto
+* operator_id - identyfikator operatora
+
+W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent został pomyślnie utworzony!" wraz z podaniem jego identyfikatora. 
+
+W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu". Dodatkowo, błedne pole powinny zostać wskazane.
 
 ### Formularz obsługi zgłoszenia awarii
 
