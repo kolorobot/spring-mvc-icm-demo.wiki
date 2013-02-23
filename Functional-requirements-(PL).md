@@ -156,5 +156,3 @@ W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzy�
     * Następujące zmiany statusów są możliwe:
           * Niepotwierdzony: zmiana na Zgłoszony lub Zamknięty
           * Rozwiązany: zmiana na Zgłoszony lub Zamknięty
-          * Niepotwierdzony: zmiana na Zgłoszony, Potwierdzony, Rozwiązany
-          * Rozwiązany: zmiana na Zgłoszony, Potwierdzony, Niepotwierdzony
