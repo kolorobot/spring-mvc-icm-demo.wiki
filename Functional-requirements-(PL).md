@@ -1,12 +1,47 @@
+## Założenia ogólne
+
+### Role użytkowników
+
+* Użytkownik
+
+@TODO
+
+* Administrator
+
+@TODO
+
+* Pracownik
+
+@TODO
+
+### Interfejs użytkownika
+
+* Formularze
+
+@TODO
+
+* Wyświetlanie błędów
+
+@TODO
+
+## Wymagania funkcjonalne
+
 ### Zakladanie konta uzytkownika (US: Użytkownik może założyć konto)
 
 Formularz powinien zawierać następujące pola:
 
 * Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, 
+* Adres e-mail użytkownika - pole tekstowe, obowiązkowe. **Pole musi być unikalne w bazie danych**
 * Telefon - pole tekstowe, nieobowiązkowe
 * Hasło 
 * Powtórz hasło (takie samo jak hasło)
+* Rola - jest to pole pomocnicze, które ma ułatwić testowanie. W realnym projekcie taka opcja jest zwykle niedostępna.
+
+Podczas zakładania konta, wykonywane są następujące walidacje:
+
+* Wymagane pola muszą zostać ustawione
+* Konto użytkownika musi być unikalne w systemie. W przypadku, gdy tak nie jest, komunikat o błędzie powinien zostać wyświetlony
+* Hasło musi zostać wpisane dwukrotnie. Jeżeli hasła nie są takie same, komunikat o błedzie powinien zostać wyświetlony
 
 ### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
 
