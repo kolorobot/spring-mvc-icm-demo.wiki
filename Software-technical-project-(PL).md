@@ -157,3 +157,7 @@ Aktualizacja wpisu w tabeli `incident`:
 
 * `status` - nowy status incydentu
 * `assignee_id` - identyfikator użytkownika, do którego został przypisany incydent
+
+W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy audyt został pomyślnie utworzony! ".
+
+W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
