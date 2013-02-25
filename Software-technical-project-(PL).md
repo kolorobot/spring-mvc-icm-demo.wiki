@@ -24,16 +24,11 @@ Incydent, Audyt, Ogólnie: Flow.
 Formularz powinien zawierać następujące pola:
 
 * Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków. **Pole musi być unikalne w bazie danych**. Pole musi mieć prawidłowy format e-mail.
+* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja formatu e-mail
 * Telefon - pole tekstowe, nieobowiązkowe
-* Hasło - pole obowiązkowe, ograniczenie 50 znaków
-* Powtórz hasło - pole obowiązkowe, ograniczenie 50 znaków
-* Rola - pole pomocnicze, które ma ułatwić testowanie. W realnym projekcie taka opcja jest zwykle niedostępna.
-
-Podczas zakładania konta, wykonywane są następujące dodatkowe walidacje:
-
-* Konto użytkownika musi być unikalne w systemie. W przypadku, gdy tak nie jest, komunikat o błędzie powinien zostać wyświetlony
-* Hasło musi zostać wpisane dwukrotnie. Jeżeli hasła nie są takie same, komunikat o błedzie powinien zostać wyświetlony
+* Hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Powtórz hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola hasło
+* Rola - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
 
 ### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
 
