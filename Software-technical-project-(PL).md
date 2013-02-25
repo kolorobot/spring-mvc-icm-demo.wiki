@@ -29,6 +29,9 @@ Formularz powinien zawierać następujące pola:
 * Hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
 * Powtórz hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola hasło
 * Rola - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
+* Przycisk potwierdzenia założenia konta
+
+Przesłanie prawidłowo wypełnionego formularza powinno spowodować założenie nowego konta.
 
 ### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
 
@@ -39,7 +42,7 @@ Formularz powinien zawierać następujące pola:
 * Zapamiętaj mnie - pole wyboru
 * Przycisk potwierdzenia logowania
 
-Przesłanie formularza powinno spowodować weryfikację danych logowania i zalogowanie do systemu.
+Przesłanie prawidłowo wypełnionego formularza powinno spowodować weryfikację danych logowania i zalogowanie do systemu.
 
 ### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
 
