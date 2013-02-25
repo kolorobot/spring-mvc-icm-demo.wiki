@@ -1,4 +1,4 @@
-## Projekt oprogramowania
+## Założenia ogólne
 
 ### Ogólny opis systemu
 
@@ -17,7 +17,7 @@ Incydent, Audyt, Ogólnie: Flow.
 * Formularze
 * Wyświetlanie błędów
 
-## Wymagania funkcjonalne
+## Projekt oprogramowania
 
 ### Zakladanie konta uzytkownika (US: Użytkownik może założyć konto)
 
