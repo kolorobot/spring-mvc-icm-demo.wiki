@@ -52,18 +52,16 @@ Role: Administrator, Pracownik, Użytkownik
 
 Strona zawiera tabelę z listą incydentów. Lista jest posortowaną po statusie (od 0 do 4) i dacie wprowadzenia. Kolumny tabeli zawierają następujące dane:
 
-* ID - unikalny identyfikator incydentu, nadawany podczas tworzenia nowego incydentu
-* Utworzony - data utworzenia
-* Typ incydentu - typ incydentu
-* Status - incydent może posiadać następujące statusy:
-    * Zgłoszony (kod: 0)
-    * Potwierdzony (kod: 1)
-    * Niepotwierdzony (kod: 2)
-    * Rozwiązany (kod: 3)
-    * Zamknięty (kod: 4)
-* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji. W zależności od roli, inne akcje są dostępne:
-    * Użytkownik - szczególy incydentu.
-    * Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
+* ID - `incident.id` 
+* Utworzony - `incident.created`
+* Typ incydentu - `incident.type`
+* Status - wartość z pola `incident.status` zdekodowana jako:
+    * Zgłoszony (kod: `0`)
+    * Potwierdzony (kod: `1`)
+    * Niepotwierdzony (kod: `2`)
+    * Rozwiązany (kod: `3`)
+    * Zamknięty (kod: `4`)
+* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji.
 
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
