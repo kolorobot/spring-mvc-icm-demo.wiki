@@ -71,27 +71,26 @@ W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegó�
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
-* Administrator - może zobaczyć szczegóły wszystkich incydentów, zgłoszonych przez wszystkich pozostałych użytkowników systemu.
-* Pracownik - może zobaczyć szczegóły tych incydentów, które sam utworzył, lub do których jest przypisany.
-* Użytkownik - może zobaczyć szczegóły tych incydentów, które sam utworzył.
-
-Strona status incydentu zawiera informacje o zgłoszeniu pobrane z tabel `incident' dla id równego identyfikatorowi incydentu, oraz tabel powiązanych: `audit`, `account`, `address`.
-
-Następujące informacje dostępne są dla wszystkich użytkowników (jeżeli nie ma informacji wyświetlony zostanie znak "-"):
+Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address`. W przypadku braku informacji wyświetlony zostanie znak "-".
 
 * ID - tabela `incident` pole `id`
 * Utworzony - tabela `incident` pole `created`
 * Typ incydentu - tabela `incident` pole `type`
 * Opis incydentu - tabela `incident` pole `description`
 * Adres incydentu - tabela `address` pola: `address_line`, `city_line`
-* Status - tabela `incident` pole `status`
+* Status - wartość z tabeli `incident` pola `status` zdekodowana jako:
+    * Zgłoszony (kod: `0`)
+    * Potwierdzony (kod: `1`)
+    * Niepotwierdzony (kod: `2`)
+    * Rozwiązany (kod: `3`)
+    * Zamknięty (kod: `4`)
 * Zgłaszający - tabela `account` pola: `email`, `phone`, `name`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
 * Przypisany - tabela `account` pola: `email`, `phone`, `name`
-* Lista audytów - tabela `audit`. Najnowsze audytu powinny znajdować się na początku listy
+* Lista audytów - tabela `audit`. Pozycje posortowane według daty dodania audytu malejąco:
     * ID - pole `id`
     * Utworzony - pole `created`
     * Opis - pole `description`
-    * Status - pola: `previous_status` i `status`, oddzielone "=>" (mówiącym o zmianie statusu)
+    * Status - pola: `previous_status` i `status`, oddzielone znakami "=>" (mówiącym o zmianie statusu)
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
