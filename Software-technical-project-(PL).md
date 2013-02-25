@@ -131,21 +131,11 @@ W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzy�
 
 ### Formularz obsługi zgłoszenia awarii (audyty) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
-* Użytkownik - nie ma dostępu do tej funkcjonalności (nie może wyświetlić formularza i dodać nowego audytu)
-* Pracownik
-    * Może zmieniać status incydentów do niego przypisanych
-    * Może dodać opis oraz zmienić status
-    * Następujące zmiany statusów są możliwe:
-          * Zgłoszony: zmiana na Potwierdzony, Niepotwierdzony, Rozwiązany
-          * Potwierdzony: zmiana na Zgłoszony, Niepotwierdzony, Rozwiązany
-          * Niepotwierdzony: zmiana na Zgłoszony, Potwierdzony, Rozwiązany
-          * Rozwiązany: zmiana na Zgłoszony, Potwierdzony, Niepotwierdzony
-* Administrator
-    * Może zmieniać status wszystkich incydentów
-    * Może przypisać pracownika następujących przypadkach:
-          * Incydent Zgłoszony
-          * Incydent Niepotwierdzony
-          * Incydent Rozwiązany
-    * Następujące zmiany statusów są możliwe:
-          * Niepotwierdzony: zmiana na Zgłoszony lub Zamknięty
-          * Rozwiązany: zmiana na Zgłoszony lub Zamknięty
+Formularz powinien zawierać następujące pola:
+
+* Nowy status - lista rozwijana, pole obowiązkowe
+* Przypisz do - lista rozwijana, pole obowiązkowe
+* Opis - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
+* Przycisk "Dodaj audyt"
+
+Poszczególne pola powinny być wyświetlane w zależności od roli przypisanej do konta użytkownika i aktualnego statusu incydentu, zgodnie z wymaganiami funkcjonalnymi.
