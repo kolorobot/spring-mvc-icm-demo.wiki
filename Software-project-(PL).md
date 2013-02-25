@@ -52,10 +52,10 @@ Role: Administrator, Pracownik, Użytkownik
 
 Strona zawiera tabelę z listą incydentów, której kolumny zawierają następujące dane:
 
-* ID - `incident.id` 
-* Utworzony - `incident.created`
-* Typ incydentu - `incident.type`
-* Status - wartość z pola `incident.status` zdekodowana jako:
+* ID - tabela `incident` pole `id` 
+* Utworzony - tabela `incident` pole `created`
+* Typ incydentu - tabela `incident` pole `type`
+* Status - wartość z tabeli `incident` pola `status` zdekodowana jako:
     * Zgłoszony (kod: `0`)
     * Potwierdzony (kod: `1`)
     * Niepotwierdzony (kod: `2`)
