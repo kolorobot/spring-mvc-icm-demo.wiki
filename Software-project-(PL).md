@@ -50,7 +50,7 @@ Przesłanie formularza powinno spowodować weryfikację danych logowania i zalog
 
 Role: Administrator, Pracownik, Użytkownik
 
-Strona zawiera tabelę z listą incydentów. Lista jest posortowaną po statusie (od 0 do 4) i dacie wprowadzenia. Kolumny tabeli zawierają następujące dane:
+Strona zawiera tabelę z listą incydentów, której kolumny zawierają następujące dane:
 
 * ID - `incident.id` 
 * Utworzony - `incident.created`
