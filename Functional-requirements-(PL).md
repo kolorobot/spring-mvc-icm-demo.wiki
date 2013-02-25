@@ -81,7 +81,7 @@ W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegó�
 * Pracownik - może zobaczyć szczegóły tych incydentów, które sam utworzył, lub do których jest przypisany.
 * Użytkownik - może zobaczyć szczegóły tych incydentów, które sam utworzył.
 
-Strona status incydentu zawiera informacje o zgłoszeniu pobrane z tabel `incident' dla id równego identyfikatorowi incydentu, oraz tabel powiązanych: `audit`, `account`, `address`.
+Strona status incydentu zawiera informacje o zgłoszeniu pobrane z tabel `incident` dla id równego identyfikatorowi incydentu, oraz tabel powiązanych: `audit`, `account`, `address`.
 
 Następujące informacje dostępne są dla wszystkich użytkowników (jeżeli nie ma informacji wyświetlony zostanie znak "-"):
 
