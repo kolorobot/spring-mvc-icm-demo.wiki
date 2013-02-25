@@ -139,3 +139,21 @@ Formularz powinien zawierać następujące pola:
 * Przycisk "Dodaj audyt"
 
 Poszczególne pola powinny być wyświetlane w zależności od roli przypisanej do konta użytkownika i aktualnego statusu incydentu, zgodnie z wymaganiami funkcjonalnymi.
+
+Przesłanie poprawnie wypełnionego formularza dodania audytu powinno spowodować wykonanie następujących operacji:
+
+Utworzenie nowego wpisu w tabeli `audit` o następującym wypełnieniu pól:
+
+* `id`
+* `created` - data wprowadzenia informacji o audycie
+* `description` - opis audytu, dopuszczalny rozmiar 255
+* `operator_id` - identyfikator operatora
+* `previous_status` - poprzedni status incydentu
+* `status` - nowy status incydentu
+* `creator_id` - identyfikator aktualnie zalogowanego użytkownika
+* `incident_id` - identyfikator incydentu, do którego został dodany audyt
+
+Aktualizacja wpisu w tabeli `incident`:
+
+* `status` - nowy status incydentu
+* `assignee_id` - identyfikator użytkownika, do którego został przypisany incydent
