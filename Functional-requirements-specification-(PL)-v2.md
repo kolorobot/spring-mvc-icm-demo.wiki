@@ -16,11 +16,6 @@ Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
 * Administrator
 * Pracownik
 
-### Interfejs użytkownika
-
-* Formularze
-* Wyświetlanie błędów
-
 ## Wymagania funkcjonalne
 
 ### Zakładanie konta użytkownika (US: Użytkownik może założyć konto)
