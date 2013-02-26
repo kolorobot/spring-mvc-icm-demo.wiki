@@ -112,44 +112,17 @@ Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w na
 * Pracownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył lub do których jest przypisany
 * Użytkownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył
 
-### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
+### Formularz dodania nowego incydentu (US: Dowolny użytkownik może zgłosić incydent)
 
 Role: Administrator, Pracownik, Użytkownik
 
-Formularz powinien zawierać następujące pola:
+Wybranie opcji dodania nowego incydentu powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
 
-* Typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Opis incydentu - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
-* Ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Przycisk "Utwórz"
+* Typu incydentu
+* Opisu incydentu
+* Adresu, pod którym wystąpił incydent
 
-Przesłanie formularza dodania nowego zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
-
-Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
-
-* `id`
-* `created` - data wprowadzenia zgłoszenia
-* `description` - opis incydentu, dopuszczalny rozmiar 255
-* `incident_type` - typ incydentu, dopuszczalny rozmiar 50
-* `operator_id` - identyfikator operatora
-* `status` - status = 0 (`NEW`)
-* `address_id` - identyfikator adresu z tabeli `address`
-* `assignee_id` - NULL
-* `creator_id` - identyfikator aktualnie zalogowanego użytkownika
-
-Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
-
-* `id`
-* `address_line` - ulica, nr domu
-* `city_line` - kod, miasto
-* `operator_id` - identyfikator operatora
-
-W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent o id {id} został pomyślnie utworzony!".
-
-W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
-
-### Formularz obsługi zgłoszenia awarii (audyty) (US: Administrator i Pracownik mogą zmienić status incydentu)
+### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
 * Użytkownik - nie ma dostępu do tej funkcjonalności (nie może wyświetlić formularza i dodać nowego audytu)
 * Pracownik
