@@ -67,7 +67,9 @@ Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dl
     * `ID` - pole `id`
     * `Utworzony` - pole `created`
     * `Opis` - pole `description`
-    * `Status` - pola: `previous_status` i `status`, oddzielone znakami "=>" (mówiącymi o zmianie statusu)
+    * `Status`
+        * Jeśli `previous_status != status` to zawartość pól przedzielona znakami `=>`
+        * Inaczej komunikat "Brak zmiany statusu"
 
 ### Formularz dodania nowego incydentu (US: Dowolny użytkownik może zgłosić incydent)
 
