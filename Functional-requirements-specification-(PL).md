@@ -116,6 +116,7 @@ Wybranie opcji dodania nowego incydentu powinno wyświetlić formularz umożliwi
 * Typu incydentu
 * Opisu incydentu
 * Adresu, pod którym wystąpił incydent
+* Numeru telefonu zgłaszającego incydent
 
 ### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
