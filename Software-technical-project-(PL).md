@@ -90,28 +90,28 @@ Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 * `operator_id` - identyfikator operatora
 * `status` - status = 0 (`Zgłoszony`)
 * `address_id` - identyfikator adresu z tabeli `address`
-* `assignee_id` - NULL
+* `assignee_id` - wartość `NULL`
 * `creator_id` - identyfikator aktualnie zalogowanego użytkownika
 
 Utworzenie nowego wpisu w tabeli `address` o następującym wypełnieniu pól:
 
-* `id`
+* `id` - unikalny identyfikator liczbowy nadawany automatycznie
 * `address_line` - ulica, nr domu
 * `city_line` - kod, miasto
 * `operator_id` - identyfikator operatora
 
-W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy incydent o id {id} został pomyślnie utworzony!".
+Operacje utworzenia nowego wpisu w tabeli `incident` i tabeli `address` powinny zostać wykonane w jednej transakcji. W przypadku prawidłowego zakończenia transakcji wyświetlenie komunikatu "Nowy incydent o id `id` został pomyślnie utworzony!".
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
-### Formularz obsługi zgłoszenia awarii (audyty) (US: Administrator i Pracownik mogą zmienić status incydentu)
+### Formularz obsługi zgłoszenia awarii (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
 Formularz powinien zawierać następujące pola:
 
-* Nowy status - lista rozwijana, pole obowiązkowe
-* Przypisz do - lista rozwijana, pole obowiązkowe
-* Opis - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
-* Przycisk "Dodaj audyt"
+* `Nowy status` - lista rozwijana, pole obowiązkowe
+* `Przypisz do` - lista rozwijana, pole obowiązkowe
+* `Opis` - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
+* Przycisk `Dodaj audyt`
 
 Poszczególne pola powinny być wyświetlane w zależności od roli przypisanej do konta użytkownika i aktualnego statusu incydentu, zgodnie z wymaganiami funkcjonalnymi.
 
@@ -119,7 +119,7 @@ Przesłanie poprawnie wypełnionego formularza dodania audytu powinno spowodowa�
 
 Utworzenie nowego wpisu w tabeli `audit` o następującym wypełnieniu pól:
 
-* `id`
+* `id` - unikalny identyfikator liczbowy nadawany automatycznie
 * `created` - data wprowadzenia informacji o audycie
 * `description` - opis audytu, dopuszczalny rozmiar 255
 * `operator_id` - identyfikator operatora
@@ -133,6 +133,6 @@ Aktualizacja wpisu w tabeli `incident`:
 * `status` - nowy status incydentu
 * `assignee_id` - identyfikator użytkownika, do którego został przypisany incydent
 
-W przypadku utworzenia wpisu wyświetlenie komunikatu "Nowy audyt został pomyślnie utworzony! ".
+Operacje utworzenia nowego wpisu w tabeli `audit` i aktualizacji wpisu w tabeli `incident` powinny zostać wykonane w jednej transakcji. W przypadku prawidłowego zakończenia transakcji wyświetlenie komunikatu "Nowy audyt został pomyślnie utworzony!".
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
