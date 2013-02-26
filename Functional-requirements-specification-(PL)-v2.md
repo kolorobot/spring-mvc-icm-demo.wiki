@@ -2,7 +2,7 @@
 
 ### Ogólny opis systemu
 
-Incydent, Audyt, Ogólnie: Flow.
+System służy zgłaszaniu przypadków awarii technicznych na osiedlu mieszkaniowym. Ma umożliwiać zgłaszanie incydentów przez Użytkowników systemu, zarządzanie zgłoszeniami incydentów przez Administratorów oraz obsługę zgłoszeń incydentów przez Pracowników technicznych w sposób zapewniający sprawną i możliwą do weryfikacji naprawę awarii.
 
 ### Identyfikator operatora
 
