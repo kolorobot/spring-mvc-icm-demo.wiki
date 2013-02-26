@@ -1,35 +1,16 @@
-## Założenia ogólne
-
-### Ogólny opis systemu
-
-Incydent, Audyt, Ogólnie: Flow.
-
-### Identyfikator operatora
-
-### Role użytkowników
-
-* Użytkownik
-* Administrator
-* Pracownik
-
-### Interfejs użytkownika
-
-* Formularze
-* Wyświetlanie błędów
-
 ## Projekt oprogramowania
 
-### Zakladanie konta uzytkownika (US: Użytkownik może założyć konto)
+### Zakładanie konta użytkownika (US: Użytkownik może założyć konto)
 
 Formularz powinien zawierać następujące pola:
 
-* Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja formatu e-mail
-* Telefon - pole tekstowe, nieobowiązkowe
-* Hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Powtórz hasło - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola hasło
-* Rola - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
-* Przycisk potwierdzenia założenia konta
+* `Twoja nazwa` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* `Adres e-mail` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja formatu e-mail
+* `Telefon` - pole tekstowe, nieobowiązkowe
+* `Hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* `Powtórz hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola `Hasło`
+* `Wybierz rolę dla konta` - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
+* Przycisk `Zarejestruj się`
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować założenie nowego konta.
 
@@ -37,43 +18,39 @@ Przesłanie prawidłowo wypełnionego formularza powinno spowodować założenie
 
 Formularz powinien zawierać następujące pola:
 
-* Adres e-mail użytkownika - pole tekstowe, wymagane
-* Hasło - pole tekstowe, wymagane
-* Zapamiętaj mnie - pole wyboru
-* Przycisk potwierdzenia logowania
+* `Adres e-mail` - pole tekstowe, wymagane
+* `Hasło` - pole tekstowe, wymagane
+* `Zapamiętaj mnie` - pole wyboru
+* Przycisk `Zaloguj się`
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować weryfikację danych logowania i zalogowanie do systemu.
 
 ### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
 
-Role: Administrator, Pracownik, Użytkownik
-
 Strona zawiera tabelę z listą incydentów, której kolumny zawierają następujące dane:
 
-* ID - tabela `incident` pole `id` 
-* Utworzony - tabela `incident` pole `created`
-* Typ incydentu - tabela `incident` pole `type`
-* Status - wartość z tabeli `incident` pola `status` zdekodowana jako:
+* `ID` - tabela `incident` pole `id` 
+* `Utworzony` - tabela `incident` pole `created`
+* `Typ incydentu` - tabela `incident` pole `type`
+* `Status` - wartość z tabeli `incident` pola `status` zdekodowana jako:
     * Zgłoszony (kod: `0`)
     * Potwierdzony (kod: `1`)
     * Niepotwierdzony (kod: `2`)
     * Rozwiązany (kod: `3`)
     * Zamknięty (kod: `4`)
-* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji.
+* `Akcja` - rozwijane menu zawierające odnośniki do możliwych akcji
 
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
-Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole akceptować powinno jedynie wartości liczbowe. 
+Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole powinno akceptować jedynie wartości liczbowe.  Aby wyświetlić szczegóły incydentu, należy wprowadzić jego identyfikator i wcisnąć `[ENTER]`.
 
-Aby wyświetlić incydent, należy wprowadzić jego identyfikator i wcisnąć `<ENTER>`.
-
-W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu - stosowny komunikat zostanie wyświetlony.
+W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu o danym identyfikatorze, zostanie wyświetlony komunikat "Nie znaleziono incydentu".
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
 Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address`. W przypadku braku informacji wyświetlony zostanie znak "-".
 
-* ID - tabela `incident` pole `id`
+* `ID` - tabela `incident` pole `id`
 * Utworzony - tabela `incident` pole `created`
 * Typ incydentu - tabela `incident` pole `type`
 * Opis incydentu - tabela `incident` pole `description`
