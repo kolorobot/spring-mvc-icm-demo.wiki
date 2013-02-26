@@ -124,21 +124,29 @@ Wybranie opcji dodania nowego incydentu powinno wyświetlić formularz umożliwi
 
 ### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
-* Użytkownik - nie ma dostępu do tej funkcjonalności (nie może wyświetlić formularza i dodać nowego audytu)
-* Pracownik
-    * Może zmieniać status incydentów do niego przypisanych
-    * Może dodać opis oraz zmienić status
-    * Następujące zmiany statusów są możliwe:
-          * Zgłoszony: zmiana na Potwierdzony, Niepotwierdzony, Rozwiązany
-          * Potwierdzony: zmiana na Zgłoszony, Niepotwierdzony, Rozwiązany
-          * Niepotwierdzony: zmiana na Zgłoszony, Potwierdzony, Rozwiązany
-          * Rozwiązany: zmiana na Zgłoszony, Potwierdzony, Niepotwierdzony
-* Administrator
-    * Może zmieniać status wszystkich incydentów
-    * Może przypisać pracownika następujących przypadkach:
-          * Incydent Zgłoszony
-          * Incydent Niepotwierdzony
-          * Incydent Rozwiązany
-    * Następujące zmiany statusów są możliwe:
-          * Niepotwierdzony: zmiana na Zgłoszony lub Zamknięty
-          * Rozwiązany: zmiana na Zgłoszony lub Zamknięty
+Role: Administrator, Pracownik
+
+Wybranie opcji dodania audytu powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
+
+* Nowego statusu incydentu
+* Przypisania incydentu do pracownika
+* Opisu wykonanych prac
+
+Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w następujący sposób w zależności od roli użytkownika i aktualnego statusu incydentu:
+
+* Użytkownik - nie ma dostępu do funkcjonalności dodawania audytu
+* Pracownik - może dodawać audyty do incydentów, które są przypisane do niego
+    * Może zmieniać status w następujący sposób
+        * incydent w statusie "Zgłoszony": zmiana na "Potwierdzony", "Niepotwierdzony" lub "Rozwiązany"
+        * incydent w statusie "Potwierdzony": zmiana na "Zgłoszony", "Niepotwierdzony" lub "Rozwiązany"
+        * incydent w statusie "Niepotwierdzony": zmiana na "Zgłoszony", "Potwierdzony" lub "Rozwiązany"
+        * incydent w statusie "Rozwiązany": zmiana na "Zgłoszony", "Potwierdzony" lub "Niepotwierdzony"
+    * Może dodać opis audytu
+* Administrator - może dodawać audyty do wszystkich incydentów
+    * Może zmieniać status w następujący sposób
+        * incydent w statusie "Niepotwierdzony": zmiana na "Zgłoszony" lub "Zamknięty"
+        * incydent w statusie "Rozwiązany": zmiana na "Zgłoszony" lub "Zamknięty"
+    * Może przypisać incydent do Pracownika lub innego Administratora, jeśli incydent jest w jednym z poniższych statusów:
+        * Zgłoszony
+        * Niepotwierdzony
+        * Rozwiązany
