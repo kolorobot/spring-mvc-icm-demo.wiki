@@ -6,7 +6,11 @@ Incydent, Audyt, Ogólnie: Flow.
 
 ### Identyfikator operatora
 
+Aby wielu studentów mogło korzystać z aplikacji w jednym czasie, po uruchomieniu konieczne jest podanie unikalnego identyfikatora operatora o długości trzech znaków. Identyfikatory w schemacie `sXX` (gdzie `XX` to liczba od `01` do `24`) zostaną przydzielone na początku zajęć.
+
 ### Role użytkowników
+
+Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
 
 * Użytkownik
 * Administrator
@@ -19,53 +23,58 @@ Incydent, Audyt, Ogólnie: Flow.
 
 ## Wymagania funkcjonalne
 
-### Zakladanie konta uzytkownika (US: Użytkownik może założyć konto)
+### Zakładanie konta użytkownika (US: Użytkownik może założyć konto)
 
-Formularz powinien zawierać następujące pola:
+Wybranie opcji założenia nowego konta użytkownika powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
 
-* Imię i nazwisko uzytkownika (nazwa) - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Adres e-mail użytkownika - pole tekstowe, obowiązkowe, ograniczenie 50 znaków. **Pole musi być unikalne w bazie danych**. Pole musi mieć prawidłowy format e-mail.
-* Telefon - pole tekstowe, nieobowiązkowe
-* Hasło - pole obowiązkowe, ograniczenie 50 znaków
-* Powtórz hasło - pole obowiązkowe, ograniczenie 50 znaków
-* Rola - pole pomocnicze, które ma ułatwić testowanie. W realnym projekcie taka opcja jest zwykle niedostępna.
+* Nazwy użytkownika
+* Adresu e-mail użytkownika
+* Numeru telefonu użytkownika
+* Hasła użytkownika
 
-Podczas zakładania konta, wykonywane są następujące dodatkowe walidacje:
+Podczas zakładania konta powinny zostać wykonane następujące walidacje:
 
-* Konto użytkownika musi być unikalne w systemie. W przypadku, gdy tak nie jest, komunikat o błędzie powinien zostać wyświetlony
-* Hasło musi zostać wpisane dwukrotnie. Jeżeli hasła nie są takie same, komunikat o błedzie powinien zostać wyświetlony
+* Adres e-mail użytkownika musi być unikalny w ramach systemu. Próba dodania użytkownika z adresem e-mail identycznym, jak przypisany do już istniejącego konta, powinna spowodować wyświetlenie komunikatu błędu.
+* Wpisywane hasło powinno być ukryte i w związku z tym powinno być zweryfikowane poprzez ponowne wprowadzenie. Jeżeli powtórnie wprowadzone hasło nie będzie takie samo, powinno to spowodować wyświetlenie komunikatu błędu.
 
 ### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
 
-Formularz powinien zawierać następujące pola:
+Wybranie opcji zalogowania do aplikacji powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
 
-* Adres e-mail użytkownika - pole wymagane
-* Hasło - pole wymagane
-* Zapamiętaj mnie - zaznaczenie opcji spowoduje, że użytkownik zostanie zapamiętany na pewien czas na danym komputerze. Po ponownym uruchomieniu przeglądarki (i podaniu kodu operatora), formularz logowania nie pojawi się
-* Przycisk logowania
+* Adresu e-mail użytkownika
+* Hasła
 
-Po nieudanej próbie logowania powinien pojawić się komunikat o błedzie: "Błąd podczas logowania. Spróbuj ponownie."
+Użytkownik powinien mieć opcję zapisania informacji o zalogowaniu na danym komputerze.
 
-Po udanej próbie logowania użytkownik zostanie przeniesiony na stronę główną serwisu - listę incydentów.
+Podanie nieprawidłowych danych (adresu e-mail użytkownika lub hasła) powinno spowodować wyświetlenie komunikatu o błędzie.
+
+Podanie prawidłowych danych powinno spowodować zalogowanie użytkownika i przeniesienie na stronę główną serwisu, czyli listę incydentów.
 
 ### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
 
 Role: Administrator, Pracownik, Użytkownik
 
-Strona zawiera tabelę z listą incydentów, posortowaną pod statusie (od 0 do 4) i dacie wprowadzenia. W razie braku rekordów, wyświetlona powinna zostać odpowiednia informacja. Lista incydentów wyświetlona jest w postaci tabeli i zawiera następujące kolumny:
+Strona zawiera tabelę z listą incydentów, zawierającą następujące dane:
 
-* ID - unikalny identyfikator incydentu, nadawany podczas tworzenia nowego incydentu
-* Utworzony - data utworzenia
-* Typ incydentu - typ incydentu
-* Status - incydent może posiadać następujące statusy:
-    * Zgłoszony (kod: 0)
-    * Potwierdzony (kod: 1)
-    * Niepotwierdzony (kod: 2)
-    * Rozwiązany (kod: 3)
-    * Zamknięty (kod: 4)
-* Akcja - rozwijane menu zawierające odnośniki do możliwych akcji. W zależności od roli, inne akcje są dostępne:
-    * Użytkownik - szczególy incydentu.
-    * Pracownik i Administrator - szczególy incydentu oraz dodanie nowego audytu
+* Identyfikator incydentu
+* Datę utworzenia incydentu
+* Typ incydentu
+* Status incydentu
+
+Każdy incydent może występować w jednym z trzech statusów:
+
+* Zgłoszony
+* Potwierdzony
+* Niepotwierdzony
+* Rozwiązany
+* Zamknięty
+
+Przy każdej pozycji tabeli powinno zostać wyświetlone menu umożliwiające wykonanie akcji dostępnych dla użytkownika o danej roli:
+
+* Użytkownik - wyświetlenie szczegółów incydentu
+* Administrator i Pracownik - wyświetlenie szczegółów incydentu i dodanie nowego wpisu obsługi incydentu (audytu)
+
+Lista incydentów powinna być posortowana według statusu i daty wprowadzenia. W razie braku wpisów do wyświetlenia, powinien zostać podany komunikat.
 
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
