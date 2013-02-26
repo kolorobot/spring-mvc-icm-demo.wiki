@@ -51,46 +51,44 @@ W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegó�
 Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address`. W przypadku braku informacji wyświetlony zostanie znak "-".
 
 * `ID` - tabela `incident` pole `id`
-* Utworzony - tabela `incident` pole `created`
-* Typ incydentu - tabela `incident` pole `type`
-* Opis incydentu - tabela `incident` pole `description`
-* Adres incydentu - tabela `address` pola: `address_line`, `city_line`
-* Status - wartość z tabeli `incident` pola `status` zdekodowana jako:
+* `Utworzony` - tabela `incident` pole `created`
+* `Typ incydentu` - tabela `incident` pole `type`
+* `Opis incydentu` - tabela `incident` pole `description`
+* `Adres incydentu` - tabela `address` pola: `address_line`, `city_line`
+* `Status` - wartość z tabeli `incident` pola `status` zdekodowana jako:
     * Zgłoszony (kod: `0`)
     * Potwierdzony (kod: `1`)
     * Niepotwierdzony (kod: `2`)
     * Rozwiązany (kod: `3`)
     * Zamknięty (kod: `4`)
-* Zgłaszający - tabela `account` pola: `email`, `phone`, `name`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
-* Przypisany - tabela `account` pola: `email`, `phone`, `name`
-* Lista audytów - tabela `audit`. Pozycje posortowane według daty dodania audytu malejąco:
-    * ID - pole `id`
-    * Utworzony - pole `created`
-    * Opis - pole `description`
-    * Status - pola: `previous_status` i `status`, oddzielone znakami "=>" (mówiącym o zmianie statusu)
+* `Zgłaszający` - tabela `account` pola: `name`, `email`, `phone`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
+* `Przypisany` - tabela `account` pola: `name`, `email`, `phone`
+* `Lista audytów` - tabela `audit`. Pozycje posortowane według daty dodania audytu malejąco:
+    * `ID` - pole `id`
+    * `Utworzony` - pole `created`
+    * `Opis` - pole `description`
+    * `Status` - pola: `previous_status` i `status`, oddzielone znakami "=>" (mówiącymi o zmianie statusu)
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
-Role: Administrator, Pracownik, Użytkownik
-
 Formularz powinien zawierać następujące pola:
 
-* Typ incydentu - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Opis incydentu - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
-* Ulica, numer domu/mieszkania - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Kod, miasto - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
-* Przycisk "Utwórz"
+* `Typ incydentu` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* `Opis incydentu` - pole tekstowe, obowiązkowe, ograniczenie 255 znaków
+* `Ulica, numer domu/mieszkania` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* `Kod, miasto` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
+* Przycisk `Utwórz`
 
 Przesłanie formularza dodania nowego zgłoszenia awarii powinno spowodować wykonanie następujących operacji:
 
 Utworzenie nowego wpisu w tabeli `incident` o następującym wypełnieniu pól:
 
-* `id`
+* `id` - unikalny identyfikator liczbowy nadawany automatycznie
 * `created` - data wprowadzenia zgłoszenia
 * `description` - opis incydentu, dopuszczalny rozmiar 255
 * `incident_type` - typ incydentu, dopuszczalny rozmiar 50
 * `operator_id` - identyfikator operatora
-* `status` - status = 0 (`NEW`)
+* `status` - status = 0 (`Zgłoszony`)
 * `address_id` - identyfikator adresu z tabeli `address`
 * `assignee_id` - NULL
 * `creator_id` - identyfikator aktualnie zalogowanego użytkownika
