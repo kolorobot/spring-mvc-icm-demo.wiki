@@ -69,7 +69,7 @@ Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dl
     * `Opis` - pole `description`
     * `Status` - pola: `previous_status` i `status`, oddzielone znakami "=>" (mówiącymi o zmianie statusu)
 
-### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
+### Formularz dodania nowego incydentu (US: Dowolny użytkownik może zgłosić incydent)
 
 Formularz powinien zawierać następujące pola:
 
