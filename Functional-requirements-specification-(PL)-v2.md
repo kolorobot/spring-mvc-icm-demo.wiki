@@ -78,35 +78,39 @@ Lista incydentów powinna być posortowana według statusu i daty wprowadzenia. 
 
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
-Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole akceptować powinno jedynie wartości liczbowe. 
+Aplikacja powinna umożliwiać wyszukanie incydentu poprzez podanie jego numerycznego identyfikatora.
 
-Aby wyświetlić incydent, należy wprowadzić jego identyfikator i wcisnąć `<ENTER>`.
-
-W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu - stosowny komunikat zostanie wyświetlony.
+Po wyszukaniu incydentu powinna zostać wyświetlona strona zawierająca szczegóły incydentu. W przypadku braku incydentu o danym identyfikatorze, powinien zostać wyświetlony komunikat "Nie znaleziono incydentu".
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
-* Administrator - może zobaczyć szczegóły wszystkich incydentów, zgłoszonych przez wszystkich pozostałych użytkowników systemu.
-* Pracownik - może zobaczyć szczegóły tych incydentów, które sam utworzył, lub do których jest przypisany.
-* Użytkownik - może zobaczyć szczegóły tych incydentów, które sam utworzył.
+Strona szczegółów incydentu powinna zawierać następujące informacje:
 
-Strona status incydentu zawiera informacje o zgłoszeniu pobrane z tabel `incident` dla id równego identyfikatorowi incydentu, oraz tabel powiązanych: `audit`, `account`, `address`.
+* Identyfikator incydentu
+* Datę i godzinę utworzenia incydentu
+* Typ incydentu
+* Opis incydentu
+* Adres pod którym wystąpił incydent
+* Aktualny status incydentu
+* Dane zgłaszającego incydent
+    * Nazwę użytkownika
+    * Adres e-mail
+    * Numer telefonu
+* Dane pracownika, do którego przypisany jest incydent
+    * Nazwę użytkownika
+    * Adres e-mail
+    * Numer telefonu
+* Listę czynności wykonanych w celu obsłużenia incydentu (audytów)
+    * Identyfikator audytu
+    * Datę i godzinę wykonania czynności
+    * Opis wykonanych czynności
+    * Związaną z wykonywaną czynnością zmianę statusu incydentu
 
-Następujące informacje dostępne są dla wszystkich użytkowników (jeżeli nie ma informacji wyświetlony zostanie znak "-"):
+Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w następujący sposób w zależności od roli użytkownika:
 
-* ID - tabela `incident` pole `id`
-* Utworzony - tabela `incident` pole `created`
-* Typ incydentu - tabela `incident` pole `type`
-* Opis incydentu - tabela `incident` pole `description`
-* Adres incydentu - tabela `address` pola: `address_line`, `city_line`
-* Status - tabela `incident` pole `status`
-* Zgłaszający - tabela `account` pola: `email`, `phone`, `name`. Dane użytkownika, który zgłosił incydent (dane wprowadzone podczas zakładania konta)
-* Przypisany - tabela `account` pola: `email`, `phone`, `name`
-* Lista audytów - tabela `audit`. Najnowsze audytu powinny znajdować się na początku listy
-    * ID - pole `id`
-    * Utworzony - pole `created`
-    * Opis - pole `description`
-    * Status - pola: `previous_status` i `status`, oddzielone "=>" (mówiącym o zmianie statusu)
+* Administrator - może zobaczyć szczegóły wszystkich incydentów, zgłoszonych przez wszystkich pozostałych użytkowników systemu
+* Pracownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył lub do których jest przypisany
+* Użytkownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył
 
 ### Formularz dodania nowego zgłoszenia awarii (US: Dowolny użytkownik może zgłosić incydent)
 
