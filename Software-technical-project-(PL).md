@@ -104,7 +104,7 @@ Operacje utworzenia nowego wpisu w tabeli `incident` i tabeli `address` powinny 
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
-### Formularz obsługi zgłoszenia awarii (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
+### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
 
 Formularz powinien zawierać następujące pola:
 
