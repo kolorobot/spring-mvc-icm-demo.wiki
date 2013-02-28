@@ -6,7 +6,7 @@ Formularz powinien zawierać następujące pola:
 
 * `Twoja nazwa` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
 * `Adres e-mail` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja formatu e-mail
-* `Telefon` - pole tekstowe, nieobowiązkowe
+* `Telefon` - pole tekstowe, nieobowiązkowe, ograniczenie 20 znaków
 * `Hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
 * `Powtórz hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola `Hasło`
 * `Wybierz rolę dla konta` - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
