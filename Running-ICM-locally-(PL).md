@@ -8,8 +8,8 @@ Baza danych
 * Projekt używa bazy danych SQLite.
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
 
-Przygotowanie aplikacji do uruchomienia (ręcznie)
--------------------------------------------------
+Przygotowanie aplikacji do uruchomienia (opis)
+----------------------------------------------
 Uwaga: Pomiń ten krok, jeżeli dostarczone zostałe pełne środowisko uruchomieniowe.
 
 * Upewnij się, że zainstalowałeś JDK 1.7
@@ -36,3 +36,24 @@ Struktura katalogu `icm` powinna wyglądać następująco:
 	│   └───work
 	└───start.bat    
 
+Uruchomienie aplikacji
+----------------------
+
+* Pobierz kompletne środowisko ze strony: [icm.zip](#)
+* Rozpakuj plik `icm.zip`
+* Uruchom `start.bat`
+
+Serwer zostanie uruchomiony:
+
+![Console](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/console.png)
+
+Zatrzymanie aplikacji
+---------------------
+
+* Przejdź do okna konsoli serwera
+* Naciśnij `Ctrl+c`
+
+Zmiana parametrów uruchomieniowych
+----------------------------------
+
+Domyślnie, podczas każdego uruchomienia, utowrzona zostanie baza danych i wypełniona domyślnymi danymi. Aby temu zapobiedz należy zmienić parametr `DATASOURCE_POPULATE` na `false`.
