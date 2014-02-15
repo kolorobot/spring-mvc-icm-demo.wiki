@@ -25,7 +25,7 @@ Formularz powinien zawierać następujące pola:
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować weryfikację danych logowania i zalogowanie do systemu.
 
-### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
+### Lista incydentów (US: Użytkownik ma dostęp do listy incydentów)
 
 Strona zawiera tabelę z listą incydentów, której kolumny zawierają następujące dane:
 
@@ -39,6 +39,10 @@ Strona zawiera tabelę z listą incydentów, której kolumny zawierają następu
     * Rozwiązany (kod: `3`)
     * Zamknięty (kod: `4`)
 * `Akcja` - rozwijane menu zawierające odnośniki do możliwych akcji
+
+### Fitrowanie incydentów (US: Użytkownik może filtrować incydenty po statusie)
+
+Na stronie incydentów istnieje możliwość filtrowania incydentów po statusie incydentu.
 
 ### Wyszukanie incydentu (US: Użytkownik może wyszukać incydent)
 
@@ -138,3 +142,10 @@ Aktualizacja wpisu w tabeli `incident`:
 Operacje utworzenia nowego wpisu w tabeli `audit` i aktualizacji wpisu w tabeli `incident` powinny zostać wykonane w jednej transakcji. W przypadku prawidłowego zakończenia transakcji wyświetlenie komunikatu "Nowy audyt został pomyślnie utworzony!".
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
+
+### Panel administracyjny
+
+Panel administracyjny umożliwia zakładanie pracowników, przeglądanie użytkowników, przeglądanie statystyk systemu oraz eksportowanie danych w formatach CSV lub XML.
+
+Dostęp do panelu administracyjnego mają użytkownicy w roli `ROLE_ADMIN`.
+
