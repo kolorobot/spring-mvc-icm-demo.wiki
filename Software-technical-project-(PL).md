@@ -143,3 +143,6 @@ Operacje utworzenia nowego wpisu w tabeli `audit` i aktualizacji wpisu w tabeli 
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
+### Logowanie zdarzeń
+
+Aplikacja loguje wszystkie najważniejsze zdarzenia do pliku. Wymagane jest logowanie sytuacji wyjątkowych wraz ze szczegółami wyjątku.
