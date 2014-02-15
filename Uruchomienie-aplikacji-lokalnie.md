@@ -16,7 +16,7 @@ Pliki SQL wykonywane podczas uruchomienia aplikacji:
 Uruchomienie aplikacji
 ----------------------
 
-* Pobierz kompletne środowisko ze strony: [icm.zip](https://docs.google.com/file/d/0B0b09VuqaAG8QXlzMGJmeVh3THM/edit?pli=1)
+* Pobierz kompletne środowisko ze strony: [icm.zip](https://drive.google.com/file/d/0B0b09VuqaAG8cU1wajN3SFY4aFE/edit?usp=sharing)
 * Rozpakuj plik `icm.zip`
 * Uruchom `start.bat`
 
