@@ -45,7 +45,7 @@ Struktura katalogu `icm` powinna wyglądać następująco:
 Uruchomienie aplikacji
 ----------------------
 
-* Pobierz kompletne środowisko ze strony: [icm.zip](#)
+* Pobierz kompletne środowisko ze strony: [icm.zip](https://docs.google.com/file/d/0B0b09VuqaAG8QXlzMGJmeVh3THM/edit?pli=1)
 * Rozpakuj plik `icm.zip`
 * Uruchom `start.bat`
 
