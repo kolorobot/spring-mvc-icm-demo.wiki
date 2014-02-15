@@ -10,9 +10,9 @@ Baza danych
 
 Pliki SQL wykonywane podczas uruchomienia aplikacji:
 
-* Schemat bazy danych: [Schema](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-schema.sql)
-* Konta użytkowników: [Accounts](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-accounts.sql)
-* Incydenty: [Incidents](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-incidents.sql)
+* [sqlite-schema.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-schema.sql)
+* [sqlite-accounts.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-accounts.sql)
+* [sqlite/sqlite-incidents.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-incidents.sql)
 
 Przygotowanie aplikacji do uruchomienia (opis)
 ----------------------------------------------
