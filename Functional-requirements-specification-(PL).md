@@ -4,10 +4,6 @@
 
 System służy zgłaszaniu przypadków awarii technicznych na osiedlu mieszkaniowym. Ma umożliwiać zgłaszanie incydentów przez Użytkowników systemu, zarządzanie zgłoszeniami incydentów przez Administratorów oraz obsługę zgłoszeń incydentów przez Pracowników technicznych w sposób zapewniający sprawną i możliwą do weryfikacji naprawę awarii.
 
-### Identyfikator operatora
-
-Aby wielu studentów mogło korzystać z aplikacji w jednym czasie, po uruchomieniu konieczne jest podanie unikalnego identyfikatora operatora o długości trzech znaków. Identyfikatory w schemacie `sXX` (gdzie `XX` to liczba od `01` do `24`) zostaną przydzielone na początku zajęć.
-
 ### Role użytkowników
 
 Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
@@ -71,11 +67,17 @@ Przy każdej pozycji tabeli powinno zostać wyświetlone menu umożliwiające wy
 
 Lista incydentów powinna być posortowana według statusu i daty wprowadzenia. W razie braku wpisów do wyświetlenia, powinien zostać podany komunikat.
 
+Listę incydentów można również filtrować po statusie incydentu.
+
 ### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
 
 Aplikacja powinna umożliwiać wyszukanie incydentu poprzez podanie jego numerycznego identyfikatora.
 
 Po wyszukaniu incydentu powinna zostać wyświetlona strona zawierająca szczegóły incydentu. W przypadku braku incydentu o danym identyfikatorze, powinien zostać wyświetlony komunikat "Nie znaleziono incydentu".
+
+### Wyszukanie incydentu zawierającego dowonly tekst (US: Użytkownik może wyszukać incydent zawierający dowolny tekst)
+
+Aplikacja powinna umożliwiać wyszukanie incydentów poprzez podanie dowolnego tekstu. Wszystkie incydenty zawierające szukany tekst w polach: typ incydentu, opis incydentu oraz opis audytu związanego z incydentem zostaną wyświetlone.
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
@@ -146,3 +148,26 @@ Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w na
         * Zgłoszony
         * Niepotwierdzony
         * Rozwiązany
+
+### Panel administracyjny
+
+#### Dodawanie
+
+Administrator może dodawać pracowników. W tym celu podaje te same dane, które użytkownik podaje podczas zakładania nowego konta. 
+
+#### Usuwanie
+
+Administrator może usunąć konta pracowników lub użytkowników. Przed usunięciem zostanie wyświetlone komunikat z prośbą o potwierdzenie.
+
+#### Filtrowanie
+
+Administrator może filtrować listę użytkowników po roli.
+
+### Statystyki
+
+Administrator ma dostęp do różnych statystyk w systemie. Statystyki dot. zgłoszonych incydentów, audytów oraz użytkowników.
+
+### Eksport danych
+
+Administrator może eksportować dane incydentów oraz użytkowników w formacie CSV oraz XML.
+
