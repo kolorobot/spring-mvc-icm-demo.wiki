@@ -40,11 +40,11 @@ Strona zawiera tabelę z listą incydentów, której kolumny zawierają następu
     * Zamknięty (kod: `4`)
 * `Akcja` - rozwijane menu zawierające odnośniki do możliwych akcji
 
-### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
+### Wyszukanie incydentu (US: Użytkownik może wyszukać incydent)
 
-Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole powinno akceptować jedynie wartości liczbowe.  Aby wyświetlić szczegóły incydentu, należy wprowadzić jego identyfikator i wcisnąć `[ENTER]`.
+Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole powinno akceptować dowolne wartości.  Aby wyświetlić szczegóły incydentu, należy wprowadzić jego identyfikator i wcisnąć `[ENTER]`.
 
-W przypadku znalezienia incydentu, zostanie wyświetlona strona z jego szczegółami. W przypadku braku incydentu o danym identyfikatorze, zostanie wyświetlony komunikat "Nie znaleziono incydentu".
+W przypadku wprowadzenia wartości tekstowej, wuszukane zostaną incydenty zawierające szukaną wartość w polach: typ, opis, opis w dowolnym audycie związanym z incydentem.
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
