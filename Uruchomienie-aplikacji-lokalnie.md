@@ -66,3 +66,11 @@ Zmiana parametrów uruchomieniowych
 ----------------------------------
 
 Domyślnie, podczas każdego uruchomienia, utowrzona zostanie baza danych i wypełniona domyślnymi danymi. Aby temu zapobiedz należy zmienić parametr `DATASOURCE_POPULATE` na `false`.
+
+Logi aplikacji i serwera
+------------------------
+
+Wszystkie logi dostępne są w katalogu `icm\tomcat\logs`. Najważniejsze z nich:
+* `icm.log` - logi aplikacji
+* `catalina.log` - logi serwera + logi aplikacji
+* `access.log` - logi serwera zawierający żądania do serwera
