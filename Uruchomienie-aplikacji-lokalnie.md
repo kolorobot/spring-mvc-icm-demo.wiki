@@ -51,11 +51,11 @@ Uruchomienie aplikacji
 
 Serwer zostanie uruchomiony:
 
-![Console](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/console.png)
+![Console](https://raw2.github.com/kolorobot/spring-mvc-icm-demo/icm-sqlite/src/main/scripts/console.png)
 
 * Przejdź do przeglądarki i wpisz adres: `localhost:8080'. Powinieneś zobaczyć ekran startowy aplikacji:
 
-![Console](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/home.png)
+![Console](https://raw2.github.com/kolorobot/spring-mvc-icm-demo/icm-sqlite/src/main/scripts/home.png)
 Zatrzymanie aplikacji
 ---------------------
 
