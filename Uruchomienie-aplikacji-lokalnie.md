@@ -8,6 +8,12 @@ Baza danych
 * Projekt używa bazy danych SQLite.
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
 
+Pliki SQL wykonywane podczas uruchomienia aplikacji:
+
+* Schemat bazy danych: [Schema](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-schema.sql)
+* Konta użytkowników: [Accounts](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-accounts.sql)
+* Incydenty: [Incidents](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-incidents.sql)
+
 Przygotowanie aplikacji do uruchomienia (opis)
 ----------------------------------------------
 Uwaga: Pomiń ten krok, jeżeli dostarczone zostałe pełne środowisko uruchomieniowe.
@@ -47,6 +53,9 @@ Serwer zostanie uruchomiony:
 
 ![Console](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/console.png)
 
+* Przejdź do przeglądarki i wpisz adres: `localhost:8080'. Powinieneś zobaczyć ekran startowy aplikacji:
+
+![Console](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/home.png)
 Zatrzymanie aplikacji
 ---------------------
 
