@@ -19,8 +19,7 @@ Uwaga: Pomiń ten krok, jeżeli dostarczone zostałe pełne środowisko uruchomi
 * Pobierz plik `icm.war` i umieść go w katalogu `icm\tomcat\webapps`
 * Zmień nazwę pliku `icm.war` na `ROOT.war`
 * Pobierz plik `start.bat` uruchamiający aplikację (https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/scripts/start.bat) i umieść go w katalogu `icm`
-* Edytuj plik `start.bat` (np. w Notepad2):
-** Zmień wartość zmiennej JAVA_HOME
+* Edytuj plik `start.bat` (np. w Notepad2) i zmień wartość zmiennej `JAVA_HOME`
 
 Struktura katalogu `icm` powinna wyglądać następująco:
 
