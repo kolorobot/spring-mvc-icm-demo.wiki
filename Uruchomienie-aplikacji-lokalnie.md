@@ -17,7 +17,7 @@ Uruchomienie aplikacji
 ----------------------
 
 * Pobierz kompletne środowisko ze strony: [icm.zip](https://drive.google.com/file/d/0B0b09VuqaAG8cU1wajN3SFY4aFE/edit?usp=sharing)
-* Rozpakuj plik `icm.zip`
+* Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
 * Uruchom `start.bat`
 
 Serwer zostanie uruchomiony:
