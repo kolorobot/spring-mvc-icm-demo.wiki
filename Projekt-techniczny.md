@@ -48,7 +48,7 @@ Na stronie incydentów istnieje możliwość filtrowania incydentów po statusie
 
 Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole powinno akceptować dowolne wartości.  Aby wyświetlić szczegóły incydentu, należy wprowadzić jego identyfikator i wcisnąć `[ENTER]`.
 
-W przypadku wprowadzenia wartości tekstowej, wuszukane zostaną incydenty zawierające szukaną wartość w polach: typ, opis, opis w dowolnym audycie związanym z incydentem.
+W przypadku wprowadzenia wartości tekstowej, wuszukane zostaną incydenty zawierające szukaną wartość w polach: `typ`, `opis`.
 
 ### Szczegóły incydentu
 
