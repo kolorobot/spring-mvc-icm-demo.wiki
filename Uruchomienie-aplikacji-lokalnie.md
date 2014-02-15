@@ -1,7 +1,6 @@
 Minimalne wymagania
 -------------------
 * Testowane na środowiskach opartych o system operacyjny Windows
-* Środowisko developerskie i uruchominiowe JAVA (JDK 1.7) - http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 Baza danych
 -----------
