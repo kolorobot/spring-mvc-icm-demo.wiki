@@ -1,6 +1,6 @@
 ## Projekt oprogramowania
 
-### Zakładanie konta użytkownika (US: Użytkownik może założyć konto)
+### Zakładanie konta użytkownika
 
 Formularz powinien zawierać następujące pola:
 
@@ -14,7 +14,7 @@ Formularz powinien zawierać następujące pola:
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować założenie nowego konta.
 
-### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
+### Logowanie do aplikacji
 
 Formularz powinien zawierać następujące pola:
 
@@ -25,7 +25,7 @@ Formularz powinien zawierać następujące pola:
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować weryfikację danych logowania i zalogowanie do systemu.
 
-### Lista incydentów (US: Użytkownik ma dostęp do listy incydentów)
+### Lista incydentów
 
 Strona zawiera tabelę z listą incydentów, której kolumny zawierają następujące dane:
 
@@ -40,17 +40,17 @@ Strona zawiera tabelę z listą incydentów, której kolumny zawierają następu
     * Zamknięty (kod: `4`)
 * `Akcja` - rozwijane menu zawierające odnośniki do możliwych akcji
 
-### Fitrowanie incydentów (US: Użytkownik może filtrować incydenty po statusie)
+### Fitrowanie incydentów
 
 Na stronie incydentów istnieje możliwość filtrowania incydentów po statusie incydentu.
 
-### Wyszukanie incydentu (US: Użytkownik może wyszukać incydent)
+### Wyszukanie incydentu
 
 Formularz wprowadzania numeru zgłoszenia powinien zawierać obowiązkowe pole wyszukiwania. Pole powinno akceptować dowolne wartości.  Aby wyświetlić szczegóły incydentu, należy wprowadzić jego identyfikator i wcisnąć `[ENTER]`.
 
 W przypadku wprowadzenia wartości tekstowej, wuszukane zostaną incydenty zawierające szukaną wartość w polach: typ, opis, opis w dowolnym audycie związanym z incydentem.
 
-### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
+### Szczegóły incydentu
 
 Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address`. W przypadku braku informacji wyświetlony zostanie znak "-".
 
@@ -75,7 +75,7 @@ Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dl
         * Jeśli `previous_status != status` to zawartość pól przedzielona słowem `na`
         * Inaczej komunikat "Brak zmiany statusu"
 
-### Formularz dodania nowego incydentu (US: Dowolny użytkownik może zgłosić incydent)
+### Formularz dodania nowego incydentu
 
 Formularz powinien zawierać następujące pola:
 
@@ -110,7 +110,7 @@ Operacje utworzenia nowego wpisu w tabeli `incident` i tabeli `address` powinny 
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
 
-### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
+### Formularz obsługi incydentu (audytu)
 
 Formularz powinien zawierać następujące pola:
 
@@ -142,10 +142,4 @@ Aktualizacja wpisu w tabeli `incident`:
 Operacje utworzenia nowego wpisu w tabeli `audit` i aktualizacji wpisu w tabeli `incident` powinny zostać wykonane w jednej transakcji. W przypadku prawidłowego zakończenia transakcji wyświetlenie komunikatu "Nowy audyt został pomyślnie utworzony!".
 
 W przypadku błędu wyświetlony powinien zostać komunikat "Nie można utworzyć nowego rekordu".
-
-### Panel administracyjny
-
-Panel administracyjny umożliwia zakładanie pracowników, przeglądanie użytkowników, przeglądanie statystyk systemu oraz eksportowanie danych w formatach CSV lub XML.
-
-Dostęp do panelu administracyjnego mają użytkownicy w roli `ROLE_ADMIN`.
 
