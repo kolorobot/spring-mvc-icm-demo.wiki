@@ -81,7 +81,7 @@ Po wyszukaniu incydentu powinna zostać wyświetlona strona zawierająca szczeg�
 
 ### Wyszukanie incydentu zawierającego dowonly tekst (US: Użytkownik może wyszukać incydent zawierający dowolny tekst)
 
-Aplikacja powinna umożliwiać wyszukanie incydentów poprzez podanie dowolnego tekstu. Wszystkie incydenty zawierające szukany tekst w polach: typ incydentu, opis incydentu oraz opis audytu związanego z incydentem zostaną wyświetlone.
+Aplikacja powinna umożliwiać wyszukanie incydentów poprzez podanie dowolnego tekstu. Wszystkie incydenty zawierające szukany tekst w polach: typ incydentu oraz opis incydentu zostaną wyświetlone.
 
 ### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
 
