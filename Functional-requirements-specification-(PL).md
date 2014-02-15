@@ -163,11 +163,11 @@ Administrator może usunąć konta pracowników lub użytkowników. Przed usuni�
 
 Administrator może filtrować listę użytkowników po roli.
 
-### Statystyki
+#### Statystyki
 
 Administrator ma dostęp do różnych statystyk w systemie. Statystyki dot. zgłoszonych incydentów, audytów oraz użytkowników.
 
-### Eksport danych
+#### Eksport danych
 
 Administrator może eksportować dane incydentów oraz użytkowników w formacie CSV oraz XML.
 
