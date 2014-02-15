@@ -4,6 +4,10 @@
 
 System służy zgłaszaniu przypadków awarii technicznych na osiedlu mieszkaniowym. Ma umożliwiać zgłaszanie incydentów przez Użytkowników systemu, zarządzanie zgłoszeniami incydentów przez Administratorów oraz obsługę zgłoszeń incydentów przez Pracowników technicznych w sposób zapewniający sprawną i możliwą do weryfikacji naprawę awarii.
 
+### Język aplikacji
+
+System dostępny jest w języku polskim.
+
 ### Role użytkowników
 
 Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
