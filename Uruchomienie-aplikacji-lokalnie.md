@@ -28,6 +28,18 @@ Serwer zostanie uruchomiony:
 * Przejdź do przeglądarki i wpisz adres: [http://localhost:8080](http://localhost:8080). Powinieneś zobaczyć ekran startowy aplikacji:
 
 ![Console](https://raw2.github.com/kolorobot/spring-mvc-icm-demo/icm-sqlite/src/main/scripts/home.png)
+
+Konta testowe
+-------------
+
+Podczas startu aplikacji, przygotowane zostaną dane testowe i dane użytkowników. Dla wszystkich kont użytkowników hasło jest takie same: `!1`
+
+* icm-admin@icm.com
+* icm-employee@icm.com
+* icm-user1@icm.com
+* icm-user3@icm.com
+* icm-user2@icm.com
+
 Zatrzymanie aplikacji
 ---------------------
 
