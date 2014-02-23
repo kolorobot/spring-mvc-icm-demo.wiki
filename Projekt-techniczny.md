@@ -9,7 +9,6 @@ Formularz powinien zawierać następujące pola:
 * `Telefon` - pole tekstowe, nieobowiązkowe, ograniczenie 20 znaków
 * `Hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków
 * `Powtórz hasło` - pole tekstowe, obowiązkowe, ograniczenie 50 znaków, walidacja zgodności z zawartością pola `Hasło`
-* `Wybierz rolę dla konta` - lista rozwijana (opcja ma ułatwić testowanie, w rzeczywistym projekcie jest zwykle niedostępna)
 * Przycisk `Zarejestruj się`
 
 Przesłanie prawidłowo wypełnionego formularza powinno spowodować założenie nowego konta.
