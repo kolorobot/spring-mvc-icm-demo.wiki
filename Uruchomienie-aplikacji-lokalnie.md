@@ -13,6 +13,11 @@ Pliki SQL wykonywane podczas uruchomienia aplikacji:
 * [sqlite-accounts.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-accounts.sql)
 * [sqlite/sqlite-incidents.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-incidents.sql)
 
+JDK
+---------------
+
+Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.7 a następnie dodaj zmienną środowiskową JAVA_HOME.
+
 Uruchomienie aplikacji
 ----------------------
 
