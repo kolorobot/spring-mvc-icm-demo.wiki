@@ -21,7 +21,7 @@ Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1
 Uruchomienie aplikacji
 ----------------------
 
-* Pobierz kompletne środowisko ze strony: [icm.zip](https://drive.google.com/file/d/0B0b09VuqaAG8WFEwUDNNdlg3NGc/edit?usp=sharing)
+* Pobierz kompletne środowisko ze strony: [icm.zip](https://docs.google.com/uc?id=0B0b09VuqaAG8WFEwUDNNdlg3NGc&export=download)
 * Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
 * Uruchom `start.bat`
 
