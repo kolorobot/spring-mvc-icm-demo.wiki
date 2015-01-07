@@ -175,6 +175,6 @@ Administrator ma dostęp do różnych statystyk w systemie. Statystyki dot. zgł
 
 Administrator może eksportować dane incydentów oraz użytkowników w formacie CSV oraz XML.
 
-### Wymagania niefunkcjonalne
+## Wymagania niefunkcjonalne
 
 Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
