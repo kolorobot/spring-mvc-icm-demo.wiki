@@ -18,7 +18,7 @@ Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
 
 ## Wymagania funkcjonalne
 
-### Zakładanie konta użytkownika (US: Użytkownik może założyć konto)
+### Zakładanie konta użytkownika
 
 Wybranie opcji założenia nowego konta użytkownika powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
 
@@ -32,7 +32,7 @@ Podczas zakładania konta powinny zostać wykonane następujące walidacje:
 * Adres e-mail użytkownika musi być unikalny w ramach systemu. Próba dodania użytkownika z adresem e-mail identycznym, jak przypisany do już istniejącego konta, powinna spowodować wyświetlenie komunikatu błędu.
 * Wpisywane hasło powinno być ukryte i w związku z tym powinno być zweryfikowane poprzez ponowne wprowadzenie. Jeżeli powtórnie wprowadzone hasło nie będzie takie samo, powinno to spowodować wyświetlenie komunikatu błędu.
 
-### Logowanie do aplikacji (US: Użytkownik może zalogować się do aplikacji)
+### Logowanie do aplikacji
 
 Wybranie opcji zalogowania do aplikacji powinno wyświetlić formularz umożliwiający wprowadzenie następujących danych:
 
@@ -45,7 +45,7 @@ Podanie nieprawidłowych danych (adresu e-mail użytkownika lub hasła) powinno 
 
 Podanie prawidłowych danych powinno spowodować zalogowanie użytkownika i przeniesienie na stronę główną serwisu, czyli listę incydentów.
 
-### Lista incydentów (US: Dowolny użytkownik ma dostęp do listy incydentów)
+### Lista incydentów
 
 Role: Administrator, Pracownik, Użytkownik
 
@@ -113,7 +113,7 @@ Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w na
 * Pracownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył lub do których jest przypisany
 * Użytkownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył
 
-### Formularz dodania nowego incydentu (US: Dowolny użytkownik może zgłosić incydent)
+### Formularz dodania nowego incydentu
 
 Role: Administrator, Pracownik, Użytkownik
 
@@ -124,7 +124,7 @@ Wybranie opcji dodania nowego incydentu powinno wyświetlić formularz umożliwi
 * Adresu, pod którym wystąpił incydent
 * Numeru telefonu zgłaszającego incydent
 
-### Formularz obsługi incydentu (audytu) (US: Administrator i Pracownik mogą zmienić status incydentu)
+### Formularz obsługi incydentu (audytu)
 
 Role: Administrator, Pracownik
 
@@ -175,3 +175,6 @@ Administrator ma dostęp do różnych statystyk w systemie. Statystyki dot. zgł
 
 Administrator może eksportować dane incydentów oraz użytkowników w formacie CSV oraz XML.
 
+### Wymagania niefunkcjonalne
+
+Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
