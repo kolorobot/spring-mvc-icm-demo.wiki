@@ -73,17 +73,17 @@ Lista incydentów powinna być posortowana według statusu i daty wprowadzenia. 
 
 Listę incydentów można również filtrować po statusie incydentu.
 
-### Wyszukanie incydentu po jego identyfikatorze (US: Użytkownik może wyszukać incydent po identyfikatorze)
+### Wyszukanie incydentu po jego identyfikatorze
 
 Aplikacja powinna umożliwiać wyszukanie incydentu poprzez podanie jego numerycznego identyfikatora.
 
 Po wyszukaniu incydentu powinna zostać wyświetlona strona zawierająca szczegóły incydentu. W przypadku braku incydentu o danym identyfikatorze, powinien zostać wyświetlony komunikat "Nie znaleziono incydentu".
 
-### Wyszukanie incydentu zawierającego dowonly tekst (US: Użytkownik może wyszukać incydent zawierający dowolny tekst)
+### Wyszukanie incydentu zawierającego dowonly tekst
 
 Aplikacja powinna umożliwiać wyszukanie incydentów poprzez podanie dowolnego tekstu. Wszystkie incydenty zawierające szukany tekst w polach: typ incydentu oraz opis incydentu zostaną wyświetlone.
 
-### Szczegóły incydentu (US: Użytkownik może zobaczyć szczegóły incydentu)
+### Szczegóły incydentu
 
 Strona szczegółów incydentu powinna zawierać następujące informacje:
 
