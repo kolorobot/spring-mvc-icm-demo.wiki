@@ -6,7 +6,7 @@ System służy zgłaszaniu przypadków awarii technicznych na osiedlu mieszkanio
 
 ### Język aplikacji
 
-System dostępny jest w języku polskim.
+System dostępny jest w języku polskim jak również w angielskim. W przyszłości możliwe jest dodawanie nowych języków.
 
 ### Role użytkowników
 
@@ -177,4 +177,5 @@ Administrator może eksportować dane incydentów oraz użytkowników w formacie
 
 ## Wymagania niefunkcjonalne
 
-Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
+* Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
+* Dane użytkowników systemu powinny bezpieczne 
