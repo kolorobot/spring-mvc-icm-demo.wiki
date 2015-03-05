@@ -182,9 +182,12 @@ Administrator ma dostęp do różnych statystyk w systemie. Statystyki dot. zgł
 
 Administrator może eksportować dane incydentów oraz użytkowników w formacie CSV oraz XML.
 
+#### Monitorowanie stanu aplikacji
+
+Aplikacja powinna udostępniać interfejsy do jej monitorowania
+
 ## Wymagania niefunkcjonalne
 
 * Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
 * Dane użytkowników systemu powinny bezpieczne
 * Aplikacja powinna działać na urządzeniach mobilnych, takich jak tablety
-* Aplikacja powinna udostępniać interfejsy do jej monitorowania
