@@ -8,6 +8,8 @@ System służy zgłaszaniu przypadków awarii technicznych na osiedlu mieszkanio
 
 System dostępny jest w języku polskim jak również w angielskim. W przyszłości możliwe jest dodawanie nowych języków.
 
+W trakcie pracy z aplikacją można zmienić język w dowolnym momencie. Dodatkowo, domyślnym językiem aplikacji jest język polski.
+
 ### Role użytkowników
 
 Konta użytkowników aplikacji mogą być tworzone w jednej z trzech ról:
@@ -113,6 +115,11 @@ Możliwość wyświetlenia szczegółów incydentu powinna być ograniczona w na
 * Pracownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył lub do których jest przypisany
 * Użytkownik - może zobaczyć szczegóły tylko tych incydentów, które sam utworzył
 
+Dodatkowe funkcjonalności:
+
+* Możliwość dodania plików do incydentu. Nie ma ograniczenia co do typu pliku. Max. rozmiar to 512KB.
+* Możliwość edycji opisu incydentu
+
 ### Formularz dodania nowego incydentu
 
 Role: Administrator, Pracownik, Użytkownik
@@ -178,4 +185,6 @@ Administrator może eksportować dane incydentów oraz użytkowników w formacie
 ## Wymagania niefunkcjonalne
 
 * Aplikacja powinna być dostępna 99,9% czasu dla jej użytkowników.
-* Dane użytkowników systemu powinny bezpieczne 
+* Dane użytkowników systemu powinny bezpieczne
+* Aplikacja powinna działać na urządzeniach mobilnych, takich jak tablety
+* Aplikacja powinna udostępniać interfejsy do jej monitorowania
