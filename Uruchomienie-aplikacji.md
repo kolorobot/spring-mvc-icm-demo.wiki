@@ -5,7 +5,7 @@ Minimalne wymagania
 Baza danych
 -----------
 
-* Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu domowym użytkownika. Można to zmienić za pomocą parametru `dataSource.url=<url>`.
+* Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu uruchomienia aplikacji (`%cd`). Można to zmienić za pomocą parametru `dataSource.url=<url>`.
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji, o ile podany został odpowiedni parametr: `dataSource.populate=true`.
 * Dodatkowo, jeżeli nie został podany parametr inicjalizacji bazy danych, po uruchomieniu aplikacji przejdź do http://localhost:8080/setup i wykonaj odpowiednią akcję.
 
@@ -47,4 +47,4 @@ Zatrzymanie aplikacji
 Logi aplikacji
 ------------------------
 
-* `icm.log` - logi aplikacji
+* `icm.log` - logi aplikacji tworzone są w katalogu uruchomienia aplikacji
