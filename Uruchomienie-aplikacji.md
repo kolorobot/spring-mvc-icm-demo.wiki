@@ -12,7 +12,7 @@ Baza danych
 JDK
 ---------------
 
-Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8 a następnie dodaj zmienną środowiskową JAVA_HOME.
+Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8 a następnie dodaj zmienną środowiskową `JAVA_HOME`.
 
 Uruchomienie aplikacji
 ----------------------
