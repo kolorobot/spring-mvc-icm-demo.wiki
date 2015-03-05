@@ -9,12 +9,6 @@ Baza danych
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji, o ile podany został odpowiedni parametr: `dataSource.populate=true`.
 * Dodatkowo, jeżeli nie został podany parametr inicjalizacji bazy danych, po uruchomieniu aplikacji przejdź do http://localhost:8080/setup i wykonaj odpowiednią akcję.
 
-Pliki SQL wykonywane podczas uruchomienia aplikacji:
-
-* [sqlite-schema.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-schema.sql)
-* [sqlite-accounts.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-accounts.sql)
-* [sqlite/sqlite-incidents.sql](https://github.com/kolorobot/spring-mvc-icm-demo/blob/icm-sqlite/src/main/resources/sqlite/sqlite-incidents.sql)
-
 JDK
 ---------------
 
@@ -26,14 +20,12 @@ Uruchomienie aplikacji
 * Pobierz kompletne środowisko ze strony: [icm.zip]()
 * Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
 * Uruchom `start.bat`
+* Przejdź do przeglądarki i wpisz adres: [http://localhost:8080](http://localhost:8080). Powinieneś zobaczyć ekran startowy aplikacji.
 
-Serwer zostanie uruchomiony:
+Zmiana parametrów uruchomieniowych
+----------------------------------
 
-![Console](https://raw2.github.com/kolorobot/spring-mvc-icm-demo/icm-sqlite/src/main/scripts/console.png)
-
-* Przejdź do przeglądarki i wpisz adres: [http://localhost:8080](http://localhost:8080). Powinieneś zobaczyć ekran startowy aplikacji:
-
-![Console](https://raw2.github.com/kolorobot/spring-mvc-icm-demo/icm-sqlite/src/main/scripts/home.png)
+Wyedytuj plik `start.bat` i zobacz, które parametry możesz zmienić.
 
 Konta testowe
 -------------
@@ -51,11 +43,6 @@ Zatrzymanie aplikacji
 
 * Przejdź do okna konsoli serwera
 * Naciśnij `Ctrl+c`
-
-Zmiana parametrów uruchomieniowych
-----------------------------------
-
-Domyślnie, podczas każdego uruchomienia, utowrzona zostanie baza danych i wypełniona domyślnymi danymi. Aby temu zapobiedz należy zmienić parametr `dataSource.populate` na `false`.
 
 Logi aplikacji
 ------------------------
