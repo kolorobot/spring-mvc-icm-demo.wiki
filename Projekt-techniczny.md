@@ -74,13 +74,13 @@ Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dl
         * Jeśli `previous_status != status` to zawartość pól przedzielona słowem `na`
         * Inaczej komunikat "Brak zmiany statusu"
 * `Lista plików` - tabela `files`. Pozycje posortowane są według daty dodania pliku. Szczegóły:
-** `ID` - identyfikator
-** `type` - typ pliku
-** `size` - rozmiar pliku
-** `name` - nazwa pliku
-** `object_type` - typ obiektu powiązanego. Aktualnie tylko `incident`
-** `object_id` - identyfikator obiektu powiązanego
-** `file` - binarna zawartość pliku
+    * `ID` - identyfikator
+    * `type` - typ pliku
+    * `size` - rozmiar pliku
+    * `name` - nazwa pliku
+    * `object_type` - typ obiektu powiązanego. Aktualnie tylko `incident`
+    * `object_id` - identyfikator obiektu powiązanego
+    * `file` - binarna zawartość pliku
 
 ### Formularz dodania nowego incydentu
 
