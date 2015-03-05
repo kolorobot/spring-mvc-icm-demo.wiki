@@ -51,7 +51,7 @@ W przypadku wprowadzenia wartości tekstowej, wuszukane zostaną incydenty zawie
 
 ### Szczegóły incydentu
 
-Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address`. W przypadku braku informacji wyświetlony zostanie znak "-".
+Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dla `id` równego podanemu identyfikatorowi incydentu) oraz tabel powiązanych: `audit`, `account`, `address` i `files`. W przypadku braku informacji wyświetlony zostanie znak "-".
 
 * `ID` - tabela `incident` pole `id`
 * `Utworzony` - tabela `incident` pole `created`
@@ -73,6 +73,14 @@ Strona szczegółów incydentu zawiera informacje pobrane z tabel `incident` (dl
     * `Status`
         * Jeśli `previous_status != status` to zawartość pól przedzielona słowem `na`
         * Inaczej komunikat "Brak zmiany statusu"
+* `Lista plików` - tabela `files`. Pozycje posortowane są według daty dodania pliku. Szczegóły:
+** `ID` - identyfikator
+** `type` - typ pliku
+** `size` - rozmiar pliku
+** `name` - nazwa pliku
+** `object_type` - typ obiektu powiązanego. Aktualnie tylko `incident`
+** `object_id` - identyfikator obiektu powiązanego
+** `file` - binarna zawartość pliku
 
 ### Formularz dodania nowego incydentu
 
