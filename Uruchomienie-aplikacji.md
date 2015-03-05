@@ -4,8 +4,10 @@ Minimalne wymagania
 
 Baza danych
 -----------
-* Projekt używa bazy danych SQLite.
-* Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
+
+* Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu domowym użytkownika. Można to zmienić za pomocą parametru `dataSource.url=<url>`.
+* Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji, o ile podany został odpowiedni parametr: `dataSource.populate=true`.
+* Dodatkowo, jeżeli nie został podany parametr inicjalizacji bazy danych, po uruchomieniu aplikacji przejdź do http://localhost:8080/setup i wykonaj odpowiednią akcję.
 
 Pliki SQL wykonywane podczas uruchomienia aplikacji:
 
@@ -16,12 +18,12 @@ Pliki SQL wykonywane podczas uruchomienia aplikacji:
 JDK
 ---------------
 
-Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.7 a następnie dodaj zmienną środowiskową JAVA_HOME.
+Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8 a następnie dodaj zmienną środowiskową JAVA_HOME.
 
 Uruchomienie aplikacji
 ----------------------
 
-* Pobierz kompletne środowisko ze strony: [icm.zip](https://docs.google.com/uc?id=0B0b09VuqaAG8WFEwUDNNdlg3NGc&export=download)
+* Pobierz kompletne środowisko ze strony: [icm.zip]()
 * Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
 * Uruchom `start.bat`
 
@@ -53,12 +55,9 @@ Zatrzymanie aplikacji
 Zmiana parametrów uruchomieniowych
 ----------------------------------
 
-Domyślnie, podczas każdego uruchomienia, utowrzona zostanie baza danych i wypełniona domyślnymi danymi. Aby temu zapobiedz należy zmienić parametr `DATASOURCE_POPULATE` na `false`.
+Domyślnie, podczas każdego uruchomienia, utowrzona zostanie baza danych i wypełniona domyślnymi danymi. Aby temu zapobiedz należy zmienić parametr `dataSource.populate` na `false`.
 
-Logi aplikacji i serwera
+Logi aplikacji
 ------------------------
 
-Wszystkie logi dostępne są w katalogu `icm\tomcat\logs`. Najważniejsze z nich:
 * `icm.log` - logi aplikacji
-* `catalina.log` - logi serwera + logi aplikacji
-* `access.log` - logi serwera zawierający żądania do serwera
