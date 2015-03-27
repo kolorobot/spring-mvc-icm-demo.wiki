@@ -5,7 +5,7 @@ Minimalne wymagania
 Baza danych
 -----------
 
-* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:8080/setup](http://localhost:9998/setup) i wykonaj odpowiednią akcję.
+* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:9998/setup](http://localhost:9998/setup) i wykonaj odpowiednią akcję.
 * Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu uruchomienia aplikacji (`%cd`). Można to zmienić za pomocą parametru `dataSource.url=<url>`.
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
 
