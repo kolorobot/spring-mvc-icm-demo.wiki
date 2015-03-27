@@ -5,14 +5,14 @@ Minimalne wymagania
 Baza danych
 -----------
 
+* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:8080/setup](http://localhost:8080/setup) i wykonaj odpowiednią akcję.
 * Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu uruchomienia aplikacji (`%cd`). Można to zmienić za pomocą parametru `dataSource.url=<url>`.
-* Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji, o ile podany został odpowiedni parametr: `dataSource.populate=true`.
-* Dodatkowo, jeżeli nie został podany parametr inicjalizacji bazy danych, po uruchomieniu aplikacji przejdź do http://localhost:8080/setup i wykonaj odpowiednią akcję.
+* Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
 
 JDK
 ---------------
 
-Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8 a następnie dodaj zmienną środowiskową `JAVA_HOME`.
+Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8.
 
 Uruchomienie aplikacji
 ----------------------
@@ -25,7 +25,7 @@ Uruchomienie aplikacji
 Zmiana parametrów uruchomieniowych
 ----------------------------------
 
-Wyedytuj plik `start.bat` i zobacz, które parametry możesz zmienić.
+Wyedytuj plik `start.bat` i zobacz, które parametry możesz zmienić. Szczególnie przydatna może być możliwość zmiany domyślnego portu, na którym aplikacja działa (8080). Zobacz zmienną `SERVER_PORT`.
 
 Konta testowe
 -------------
