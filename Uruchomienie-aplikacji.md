@@ -5,7 +5,7 @@ Minimalne wymagania
 Baza danych
 -----------
 
-* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:8080/setup](http://localhost:8080/setup) i wykonaj odpowiednią akcję.
+* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:8080/setup](http://localhost:9998/setup) i wykonaj odpowiednią akcję.
 * Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu uruchomienia aplikacji (`%cd`). Można to zmienić za pomocą parametru `dataSource.url=<url>`.
 * Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
 
@@ -20,12 +20,12 @@ Uruchomienie aplikacji
 * Pobierz kompletne środowisko ze strony: [icm.zip]()
 * Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
 * Uruchom `start.bat`
-* Przejdź do przeglądarki i wpisz adres: [http://localhost:8080](http://localhost:8080). Powinieneś zobaczyć ekran startowy aplikacji.
+* Przejdź do przeglądarki i wpisz adres: [http://localhost:9998](http://localhost:9998). Powinieneś zobaczyć ekran startowy aplikacji.
 
 Zmiana parametrów uruchomieniowych
 ----------------------------------
 
-Wyedytuj plik `start.bat` i zobacz, które parametry możesz zmienić. Szczególnie przydatna może być możliwość zmiany domyślnego portu, na którym aplikacja działa (8080). Zobacz zmienną `SERVER_PORT`.
+Wyedytuj plik `start.bat` i zobacz, które parametry możesz zmienić. Szczególnie przydatna może być możliwość zmiany domyślnego portu, na którym aplikacja działa (9998). Zobacz zmienną `SERVER_PORT`.
 
 Konta testowe
 -------------
