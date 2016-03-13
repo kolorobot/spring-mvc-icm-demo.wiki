@@ -5,22 +5,25 @@ Minimalne wymagania
 Baza danych
 -----------
 
-* Jeżeli nie został podany parametr inicjalizacji bazy danych (zobacz poniżej), po uruchomieniu aplikacji przejdź do [http://localhost:9998/setup](http://localhost:9998/setup) i wykonaj odpowiednią akcję.
 * Projekt używa bazy danych SQLite. Domyślnie baza danych utworzona zostanie w katalogu uruchomienia aplikacji (`%cd`). Można to zmienić za pomocą parametru `dataSource.url=<url>`.
-* Schemat bazy danych zostanie utworzony i zainicjalizowany przykładowymi danymi podczas uruchamiania aplikacji.
+
 
 JDK
 ---------------
 
 Do uruchomienia aplikacji wymagane jest środowisko JAVA (JDK). Zainstaluj JDK 1.8.
 
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
 Uruchomienie aplikacji
 ----------------------
 
-* Pobierz kompletne środowisko ze strony: [icm.zip]()
-* Rozpakuj plik `icm.zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji.
+* Pobierz kompletne środowisko używając linka: [icm-1.1.bin.zip](https://drive.google.com/open?id=0B0b09VuqaAG8NHMydEF5bHRiM0E)
+* Rozpakuj plik `zip` **Uwaga**: Upewnij się, że w ścieżce dostępu do katalogu `icm` nie spacji!
+* Przejdź do katalogu aplikacji
 * Uruchom `start.bat`
-* Przejdź do przeglądarki i wpisz adres: [http://localhost:9998](http://localhost:9998). Powinieneś zobaczyć ekran startowy aplikacji.
+* Przejdź do przeglądarki i wpisz adres: [http://localhost:9998](http://localhost:9998).
+* Przy pierwszym uruchomienia, pojawi się ekran inicjalizacji bazy danych.
 
 Zmiana parametrów uruchomieniowych
 ----------------------------------
